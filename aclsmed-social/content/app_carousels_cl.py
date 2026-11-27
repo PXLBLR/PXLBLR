@@ -97,7 +97,7 @@ Educational only, not a diagnostic tool.""",
 }
 
 CL03 = {
-    "id": "CL03_work_an_ecg_case", "app": "CardioLens AI", "date": "2026-12-02", "time": "16:00", "keyword": "LENS",
+    "id": "CL03_work_an_ecg_case", "app": "CardioLens AI", "date": "2026-11-30", "time": "16:00", "keyword": "LENS",
     "caption": f"""How to work an ECG case, the same way every time. Save this. 🩺
 
 1. Patient first. Is the rhythm causing hypotension, acutely altered mental status, signs of shock, ischemic chest discomfort or acute heart failure? Then it's unstable: get help and follow the AHA tachy- or brady- algorithm. No pulse? Start CPR.
@@ -156,7 +156,7 @@ Educational only, not a diagnostic tool.""",
 }
 
 CL04 = {
-    "id": "CL04_conduction_system", "app": "CardioLens AI", "date": "2026-11-27", "time": "16:00", "keyword": "LENS",
+    "id": "CL04_conduction_system", "app": "CardioLens AI", "date": "2026-12-03", "time": "16:00", "keyword": "LENS",
     "caption": f"""The conduction system in 1 slide, and what each part draws on the ECG. ⚡
 
 SA node fires → the atria depolarize = the P wave. Upright P in lead II before every QRS: points to a sinus beat.
@@ -214,7 +214,7 @@ Educational only, not a diagnostic tool.""",
 }
 
 CL05 = {
-    "id": "CL05_axis_two_leads", "app": "CardioLens AI", "date": "2026-11-29", "time": "16:00", "keyword": "LENS",
+    "id": "CL05_axis_two_leads", "app": "CardioLens AI", "date": "2026-11-28", "time": "16:00", "keyword": "LENS",
     "caption": f"""Axis in 2 leads: I and aVF. 🧭
 
 Step 1: Is the QRS mostly up or mostly down in each lead? Compare the R with the Q + S.

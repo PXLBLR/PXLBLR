@@ -1,0 +1,13 @@
+The conduction system in 1 slide, and what each part draws on the ECG. ⚡
+
+SA node fires → the atria depolarize = the P wave. Upright P in lead II before every QRS: points to a sinus beat.
+AV node slows the impulse → His bundle → bundle branches = the flat PR segment. Whole PR (start of P to start of QRS): 0.12–0.20 s.
+Purkinje fibers fire both ventricles at once = a quick, narrow QRS (under 0.12 s). A detour, like a blocked bundle branch or a beat that starts in the ventricle, makes it 0.12 s or wider.
+
+Pacemaker rates: SA node 60–100/min; backups: AV junction 40–60/min (narrow QRS), ventricles 20–40/min (wide QRS). The fastest one sets the pace; a lower one takes over as an escape rhythm when the faster one fails or is blocked.
+
+Comment LENS and we'll DM you the link to CardioLens AI.
+
+Educational only, not a diagnostic tool. Never upload a strip with patient identifiers.
+
+#ECG #EKG #NursingStudent #CardiacNurse #NursingSchool

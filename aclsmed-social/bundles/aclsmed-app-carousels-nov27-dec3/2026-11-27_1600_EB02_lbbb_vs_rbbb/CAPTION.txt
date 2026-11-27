@@ -1,0 +1,13 @@
+LBBB vs RBBB: build both. 🫀
+
+First, measure: a bundle branch block needs a QRS of 0.12 s (120 ms) or more.
+Then look at V1.
+RBBB: rsR′ in V1 or V2, plus a wide S wave in I and V6.
+LBBB: broad, notched or slurred R in I, aVL, V5 and V6, no q in I, V5 or V6, and a deep S (rS or QS) in V1. ST and T usually point opposite the QRS.
+Memory aid (the turn signal): QRS ends up in V1 = right bundle, ends down = left.
+
+Every tracing here was made with ECG Builder's waveform engine (on Google Play now, iPhone and iPad coming soon). Comment BUILD and we'll DM you the link.
+
+Every tracing is synthetic. Educational only, not diagnostic, not a medical device.
+
+#ECG #EKG #BundleBranchBlock #NursingStudent #Paramedic

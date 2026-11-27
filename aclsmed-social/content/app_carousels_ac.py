@@ -253,7 +253,7 @@ Practice it with the Infant Symptomatic Bradycardia MegaCode (no. 15, Pro plan);
 }
 
 AC05 = {
-    "id": "AC05_debrief_5_questions", "app": "ACLSMED Sim", "date": "2026-11-30", "time": "16:00", "keyword": "SIM",
+    "id": "AC05_debrief_5_questions", "app": "ACLSMED Sim", "date": "2026-11-29", "time": "16:00", "keyword": "SIM",
     "caption": f"""Debrief like a pro: 5 questions. 🗣️ (PEARLS framework)
 
 Set the scene: "Let's spend X minutes debriefing. Our goal is to improve how we work together and care for our patients."
@@ -296,7 +296,7 @@ ACLSMED Sim's LOG (Instructor Remote, Pro/Clinical Suite) time-stamps every rhyt
 }
 
 AC06 = {
-    "id": "AC06_drowning_breaths_first", "app": "ACLSMED Sim", "date": "2026-12-03", "time": "16:00", "keyword": "SIM",
+    "id": "AC06_drowning_breaths_first", "app": "ACLSMED Sim", "date": "2026-12-02", "time": "16:00", "keyword": "SIM",
     "caption": f"""Drowning arrest: why breaths can't be skipped. 🌊
 
 It's a hypoxic arrest. AHA 2025: cardiac arrest after drowning is generally the result of severe hypoxemia, so oxygen is recommended when available.

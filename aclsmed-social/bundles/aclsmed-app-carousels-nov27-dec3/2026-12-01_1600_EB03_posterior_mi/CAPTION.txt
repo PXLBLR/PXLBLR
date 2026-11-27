@@ -1,0 +1,13 @@
+Posterior MI: the STEMI hiding in V1–V3. 🔎
+
+V1–V3 face the front of the heart, so a posterior STEMI shows up there upside down: ST depression and tall R waves, often with an upright T (in this example only in V3). Flip the strip and it looks like a STEMI.
+Prove it with posterior leads V7–V9 (5th intercostal space: posterior axillary, mid-scapular, paraspinal). ST elevation of 0.5 mm or more is positive; in men under 40, use 1 mm.
+The 2025 ACC/AHA ACS guideline: ST depression in V1–V3 could be an evolving posterior STEMI. Get posterior leads, and if it's an equivalent, follow the STEMI pathway.
+
+The example sheet was made with ECG Builder's waveform engine. Its masthead says posterior ST elevation: the app names the posterior injury; the 12 leads show its mirror.
+
+Comment BUILD and we'll DM you the link to ECG Builder (on Google Play now, iPhone and iPad coming soon).
+
+Every tracing is synthetic. Educational only, not diagnostic, not a medical device.
+
+#ECG #STEMI #PosteriorMI #EmergencyNursing #Paramedic

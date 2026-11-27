@@ -1,0 +1,8 @@
+Keyword: LENS
+
+Here's CardioLens AI 👉 https://apps.apple.com/app/cardiolens/id6761556643
+Android: https://play.google.com/store/apps/details?id=com.cardiolens.android
+
+First thing to try: with Pro, open Learn → Study Modules → Axis Interpretation and use the Axis Finder (iPhone): set lead I and aVF up or down; it names the quadrant. I up, aVF down? It will say left axis, so check lead II yourself (slide 4). Free modules to start with: PQRST Waves and Conduction System.
+
+Educational only, not a diagnostic tool.

@@ -66,7 +66,7 @@ APP_AVAIL = ("Availability: Android live on Google Play (" + ECGBUILDER_ANDROID 
              "ecg-builder; CALENDAR_APP_CAROUSELS.md)")
 
 EB02 = {
-    "id": "EB02_lbbb_vs_rbbb", "app": "ECG Builder", "date": "2026-11-28", "time": "16:00", "keyword": "BUILD",
+    "id": "EB02_lbbb_vs_rbbb", "app": "ECG Builder", "date": "2026-11-27", "time": "16:00", "keyword": "BUILD",
     "caption": """LBBB vs RBBB: build both. 🫀
 
 First, measure: a bundle branch block needs a QRS of 0.12 s (120 ms) or more.

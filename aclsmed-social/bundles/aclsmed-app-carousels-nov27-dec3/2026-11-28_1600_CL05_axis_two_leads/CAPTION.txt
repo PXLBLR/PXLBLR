@@ -1,0 +1,13 @@
+Axis in 2 leads: I and aVF. 🧭
+
+Step 1: Is the QRS mostly up or mostly down in each lead? Compare the R with the Q + S.
+Step 2: Both up = normal. I down, aVF up = right axis. Both down = extreme axis.
+Step 3: I up, aVF down? Check lead II before you call it left axis. II up = between 0° and −30° = still normal. II down = past −30° = left axis deviation.
+
+Adult normal axis: −30° to +90° (AHA/ACCF/HRS standardization statement). Some books use +100° as the upper limit.
+
+Comment LENS and we'll DM you the link to CardioLens AI.
+
+Educational only, not a diagnostic tool. Never upload a strip with patient identifiers.
+
+#ECG #12Lead #EKG #NursingStudent #Paramedic

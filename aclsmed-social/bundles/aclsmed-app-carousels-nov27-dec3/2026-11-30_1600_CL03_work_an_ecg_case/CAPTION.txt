@@ -1,0 +1,13 @@
+How to work an ECG case, the same way every time. Save this. 🩺
+
+1. Patient first. Is the rhythm causing hypotension, acutely altered mental status, signs of shock, ischemic chest discomfort or acute heart failure? Then it's unstable: get help and follow the AHA tachy- or brady- algorithm. No pulse? Start CPR.
+2. Rhythm and rate: the 5 questions (rate, regular, P, PR, QRS).
+3. The 12-lead: a change in 2 or more contiguous leads? Name the group: inferior II, III, aVF · lateral I, aVL, V5–V6 · anterior V1–V4.
+4. The old ECG: it helps tell a new finding from a chronic one, but it should never delay treatment.
+5. Act: escalate what's new, per your protocol. Still symptomatic with a non-diagnostic first ECG? Repeat it every 15–30 min over the first 1–2 hours.
+
+Comment LENS and we'll DM you the link to CardioLens AI.
+
+Educational only, not a diagnostic tool. Never upload a strip with patient identifiers.
+
+#ECG #12Lead #NursingStudent #Paramedic #CardiacNurse
