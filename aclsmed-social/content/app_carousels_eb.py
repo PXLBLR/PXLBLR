@@ -66,7 +66,7 @@ APP_AVAIL = ("Availability: Android live on Google Play (" + ECGBUILDER_ANDROID 
              "ecg-builder; CALENDAR_APP_CAROUSELS.md)")
 
 EB02 = {
-    "id": "EB02_lbbb_vs_rbbb", "app": "ECG Builder", "date": "2026-10-19", "time": "12:00", "keyword": "BUILD",
+    "id": "EB02_lbbb_vs_rbbb", "app": "ECG Builder", "date": "2026-11-28", "time": "16:00", "keyword": "BUILD",
     "caption": """LBBB vs RBBB: build both. 🫀
 
 First, measure: a bundle branch block needs a QRS of 0.12 s (120 ms) or more.
@@ -108,7 +108,7 @@ Try it free: type "RBBB at 76" and you get the full 12-lead as a watermarked pre
 }
 
 EB03 = {
-    "id": "EB03_posterior_mi", "app": "ECG Builder", "date": "2026-10-22", "time": "12:00", "keyword": "BUILD",
+    "id": "EB03_posterior_mi", "app": "ECG Builder", "date": "2026-12-01", "time": "16:00", "keyword": "BUILD",
     "caption": """Posterior MI: the STEMI hiding in V1–V3. 🔎
 
 V1–V3 face the front of the heart, so a posterior STEMI shows up there upside down: ST depression and tall R waves, often with an upright T (in this example only in V3). Flip the strip and it looks like a STEMI.

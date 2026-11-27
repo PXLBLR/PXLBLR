@@ -7,10 +7,12 @@
 Each carousel goes in its own dated folder with the slides in order plus CAPTION.txt, ALT.txt, DM.txt and
 SOURCES.txt; `post` also writes schedule.json.
 """
+import datetime as dt
 import json
 import shutil
 import sys
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).parent))
 import review  # noqa: E402
@@ -47,7 +49,7 @@ if __name__ == "__main__":
                 continue
         folder, n = write_item(c, dest)
         schedule.append({"id": c["id"], "app": c["app"], "type": "carousel", "slides": n,
-                         "publish_at": f"{c['date']}T{c['time']}:00-04:00", "folder": folder.name,
+                         "publish_at": dt.datetime.fromisoformat(f"{c['date']}T{c['time']}").replace(tzinfo=ZoneInfo("America/New_York")).isoformat(), "folder": folder.name,
                          "keyword": c["keyword"]})
         print(f"{'OK  ' if mode == 'post' else 'PREV'} {folder.name} ({n} slides)")
     if mode == "post":

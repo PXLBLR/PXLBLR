@@ -161,7 +161,7 @@ Practice it: ACLSMED Sim's pediatric MegaCodes (Pro plan) put the weight on the 
 }
 
 AC03 = {
-    "id": "AC03_mock_code_15min", "app": "ACLSMED Sim", "date": "2026-10-21", "time": "12:00", "keyword": "SIM",
+    "id": "AC03_mock_code_15min", "app": "ACLSMED Sim", "date": "2026-11-27", "time": "21:00", "keyword": "SIM",
     "caption": f"""Plan a 15-minute mock code. Brief, run, debrief. ⏱️
 
 0–3 min BRIEF: 2–3 observable objectives (e.g. leader assigns every role out loud; closed-loop communication on every drug order). Assign real roles: leader, compressors, airway, meds/IV, recorder. Ground rules: expectations, psychological safety, confidentiality, the fiction contract, a quick tour of the monitor.
@@ -253,7 +253,7 @@ Practice it with the Infant Symptomatic Bradycardia MegaCode (no. 15, Pro plan);
 }
 
 AC05 = {
-    "id": "AC05_debrief_5_questions", "app": "ACLSMED Sim", "date": "2026-10-27", "time": "12:00", "keyword": "SIM",
+    "id": "AC05_debrief_5_questions", "app": "ACLSMED Sim", "date": "2026-11-30", "time": "16:00", "keyword": "SIM",
     "caption": f"""Debrief like a pro: 5 questions. 🗣️ (PEARLS framework)
 
 Set the scene: "Let's spend X minutes debriefing. Our goal is to improve how we work together and care for our patients."
@@ -296,7 +296,7 @@ ACLSMED Sim's LOG (Instructor Remote, Pro/Clinical Suite) time-stamps every rhyt
 }
 
 AC06 = {
-    "id": "AC06_drowning_breaths_first", "app": "ACLSMED Sim", "date": "2026-10-30", "time": "12:00", "keyword": "SIM",
+    "id": "AC06_drowning_breaths_first", "app": "ACLSMED Sim", "date": "2026-12-03", "time": "16:00", "keyword": "SIM",
     "caption": f"""Drowning arrest: why breaths can't be skipped. 🌊
 
 It's a hypoxic arrest. AHA 2025: cardiac arrest after drowning is generally the result of severe hypoxemia, so oxygen is recommended when available.
