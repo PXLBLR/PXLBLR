@@ -2,3 +2,4 @@ aclsmed-social/out/preview/
 __pycache__/
 *.pyc
 *.wav
+aclsmed-social/bundles/*.zip
