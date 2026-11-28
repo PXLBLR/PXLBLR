@@ -1,0 +1,71 @@
+{
+ "id": "R11_sinus_brady",
+ "n": 11,
+ "rhythm": "Sinus bradycardia",
+ "voice": "Mikko (narration) v2",
+ "direction": "Calm, warm, confident educator. One continuous read, conversational pace (~150 wpm). Let sentences run into each other; small natural breaths, no robotic gaps. Slight lift on 'Now', settle down on the key line.",
+ "spoken": [
+  [
+   "QRS",
+   "Q-R-S"
+  ]
+ ],
+ "lines": [
+  {
+   "id": "l1",
+   "cue": "pre",
+   "text": "This is a normal heartbeat.",
+   "gap_after": 0.25
+  },
+  {
+   "id": "l2",
+   "cue": "pre",
+   "text": "The SA node fires, the signal travels down through the AV node, and both ventricles squeeze together.",
+   "gap_after": 0.45
+  },
+  {
+   "id": "l3",
+   "cue": "onset",
+   "text": "Now, sinus bradycardia.",
+   "gap_after": 0.35
+  },
+  {
+   "id": "l4",
+   "cue": "mech",
+   "text": "Every beat has a P wave before its QRS.",
+   "gap_after": 0.35
+  },
+  {
+   "id": "l5",
+   "cue": "key",
+   "text": "The SA node fires slowly, under 60 a minute.",
+   "gap_after": 0.45
+  },
+  {
+   "id": "l6",
+   "cue": "mech",
+   "text": "It's often normal, in athletes or sleep, or from beta-blockers, hypoxia, or ischemia.",
+   "gap_after": 0.4
+  },
+  {
+   "id": "l7",
+   "cue": "action",
+   "text": "If perfusion is poor, give atropine. If it fails, pace, or start an epinephrine or dopamine drip.",
+   "gap_after": 0.5
+  },
+  {
+   "id": "l8",
+   "cue": "end",
+   "text": "Practice it on ACLSMED Sim. ACLSmed dot com.",
+   "gap_after": 1.2
+  }
+ ],
+ "review": "Clinical fact-check 2026-11-27 (fresh-context agent vs AHA 2025 Part 9 Adult ALS + 2025 Adult Bradycardia algorithm, AHA/ACCF/HRS ECG standardization, 2018 ACC/AHA/HRS bradycardia guideline) applied: 'Every beat is still normal' -> P wave before its QRS (rate itself is not normal); treatment trigger 'symptoms' -> 'perfusion is poor' (algorithm treats cardiopulmonary compromise). No doses in the narration. Awaiting RN sign-off.",
+ "sources": [
+  "Wigginton JG et al. Part 9: Adult Advanced Life Support: 2025 AHA Guidelines for CPR and ECC. Circulation 2025;152(suppl 2):S538-S577. doi:10.1161/CIR.0000000000001376. Section 'Initial Management of Bradycardia' (rec 1 treat reversible causes, COR 1; rec 2 atropine for bradycardia with hemodynamic compromise, COR 2a; rec 4 epinephrine/dopamine infusion or transcutaneous pacing if unresponsive to atropine, COR 2b). Notes bradycardia historically <60/min; 2018 guideline uses <50/min; normal in athletes and during sleep. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+  "AHA 2025 Adult Bradycardia With a Pulse Algorithm (accessible version): compromise = hypotension, acutely altered mental status, signs of shock, ischemic chest discomfort, acute heart failure; atropine, then if ineffective transcutaneous pacing and/or dopamine or epinephrine infusion; causes incl. myocardial ischemia, beta blockers, hypoxia. Atropine 1 mg IV bolus, repeat every 3-5 min, max 3 mg (not used in narration). https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Accessible/Algorithm-ACLS-Bradycardia-LngDscrp-250725-Ed.pdf",
+  "Mason JW, Hancock EW, Gettes LS. Recommendations for the Standardization and Interpretation of the Electrocardiogram, Part II: Diagnostic Statement List (AHA/ACCF/HRS). Circulation 2007;115:1325-1332 ('Sinus bradycardia' statement; no rate criterion given). https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.106.180201",
+  "Kusumoto FM et al. 2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay. Circulation 2019;140:e382-e482 (sinus bradycardia <50 bpm; sleep and athletic conditioning as causes). https://www.ahajournals.org/doi/10.1161/CIR.0000000000000628",
+  "Strip: synthetic lead II from ECGSim preset 'sinus-brady' (42/min, PR 0.16 s, QRS 0.09 s)."
+ ]
+}

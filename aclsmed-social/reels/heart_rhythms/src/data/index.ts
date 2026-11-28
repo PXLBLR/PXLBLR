@@ -18,6 +18,8 @@ import t8 from './R09_mobitz2.timeline.json';
 import s8 from './R09_mobitz2.strips.json';
 import t9 from './R10_chb.timeline.json';
 import s9 from './R10_chb.strips.json';
+import t10 from './R11_sinus_brady.timeline.json';
+import s10 from './R11_sinus_brady.strips.json';
 
 export const DATA: Record<string, { timeline: any; strips: any }> = {
   R01_vfib: { timeline: t0, strips: null },
@@ -30,4 +32,5 @@ export const DATA: Record<string, { timeline: any; strips: any }> = {
   R08_svt: { timeline: t7, strips: s7 },
   R09_mobitz2: { timeline: t8, strips: s8 },
   R10_chb: { timeline: t9, strips: s9 },
+  R11_sinus_brady: { timeline: t10, strips: s10 },
 };

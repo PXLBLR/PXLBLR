@@ -19,6 +19,7 @@ all 10 listed as Scheduled in Studio). Upload copies under 10 MB (5 re-encoded H
 | 08 | SVT | Nov 16 12:00 PM ET | scheduled | https://youtube.com/shorts/3O9pDyaZnu4 |
 | 09 | Mobitz II | Nov 17 12:00 PM ET | scheduled | https://youtube.com/shorts/DRjlZK9hxs8 |
 | 10 | Third-degree block | Nov 18 12:00 PM ET | scheduled | https://youtube.com/shorts/TguiqLK2ts0 |
+| 11 | Sinus bradycardia | Nov 28 9:00 PM ET | scheduled (RN sign-off 2026-11-27) | https://youtube.com/shorts/g45IJEhiPqE |
 Files: `~/Downloads/ACLSMED heart rhythms review/NN-<slug>.mp4` (cover = the `2-rhythm-start` still).
 
 ## 01 · V-fib · Mon Nov 9
@@ -317,6 +318,36 @@ Third-degree AV block: atria and ventricles on separate clocks, with a slow esca
 Rhythm 10 of 10 in the ACLSMED heart rhythms series. Practice it on ACLSMED Sim, on the App Store and Google Play. More at aclsmed.com
 
 #ACLS #HeartBlock #Shorts
+
+Educational only, not diagnostic and not a substitute for certified ACLS training. Synthetic tracing.
+```
+
+## 11 · sinus bradycardia · not scheduled (built 2026-11-27, awaiting RN sign-off)
+
+**Instagram caption**
+```
+Sinus bradycardia: every beat normal, just slow. 🫀
+
+The SA node still starts every beat and the signal takes the normal path, with a P wave before every QRS. It just fires under 60 a minute. That's often normal in athletes and during sleep, but beta-blockers, hypoxia or ischemia can cause it too. Treat it only if perfusion is poor: atropine first, and if that fails, pacing or an epinephrine or dopamine drip. Always look for the cause.
+
+Rhythm 11 in our heart rhythms series. Practice it on ACLSMED Sim.
+
+Comment SIM and we'll DM you the link.
+
+#ACLS #Bradycardia #NurseEducator #CriticalCareNursing #Paramedic
+
+Educational only, not diagnostic and not a substitute for certified ACLS training. Synthetic tracing.
+```
+
+**YouTube title:** Sinus bradycardia: normal beats, slow rate | Heart Rhythms 11 #Shorts
+
+**YouTube description**
+```
+In sinus bradycardia the SA node fires under 60 a minute, but every beat follows the normal path. Often normal in athletes and during sleep. If perfusion is poor: atropine, then pacing or an epinephrine or dopamine drip, and treat the cause.
+
+Rhythm 11 in the ACLSMED heart rhythms series. Practice it on ACLSMED Sim, on the App Store and Google Play. More at aclsmed.com
+
+#ACLS #Bradycardia #Shorts
 
 Educational only, not diagnostic and not a substitute for certified ACLS training. Synthetic tracing.
 ```

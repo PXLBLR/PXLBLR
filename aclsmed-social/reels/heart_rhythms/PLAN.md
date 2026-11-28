@@ -19,6 +19,7 @@ Every reel goes through the clinical review gate (sources, independent audit, RN
 | 08 | Mon Nov 16 | SVT (AVNRT) | A tiny loop spinning inside the AV node | Vagal manoeuvres → adenosine; synchronized cardioversion if unstable |
 | 09 | Tue Nov 17 | 2nd-degree Mobitz II | Some atrial beats stop below the AV node | Pacing ready; unstable → pacing/epinephrine |
 | 10 | Wed Nov 18 | 3rd-degree block | Atria and ventricles fire on their own clocks; nothing crosses | Pacing; atropine may not work |
+| 11 | (not scheduled) | Sinus bradycardia | Normal sinus conduction, just slow (~42/min) | Only if perfusion is poor: atropine, then pacing or epinephrine/dopamine drip |
 
 Valves: open question to the owner — show valve opening/closing per beat (and failing to move in VF/PEA), or only the
 affected conduction/region?
@@ -38,3 +39,15 @@ Sources to cite (V-fib): AHA 2025 Adult Cardiac Arrest Algorithm (VF/pVT shockab
 AHA/ACCF/HRS ECG standardization (no identifiable P, QRS or T in VF). Strip is synthetic.
 
 Mockup render: `out/heart_vfib_mockup.mp4` (SFX only: the app's QRS beep on sinus beats, V-fib alarm; voice added on the Mac).
+
+## 11 Sinus bradycardia (built 2026-11-27, awaiting RN sign-off; not scheduled)
+Heart: the normal sinus conduction animation (`heart: "sinus"`, the same mode as every reel's normal beat) at 42/min;
+existing heart.png, no new anatomy. Strip: ECGSim `sinus-brady` (42/min, PR 0.16 s, QRS 0.09 s).
+Sources to cite (sinus bradycardia): AHA 2025 Part 9 Adult ALS, "Initial Management of Bradycardia" (treat reversible
+causes, COR 1; atropine for bradycardia with hemodynamic compromise, COR 2a; if unresponsive, epinephrine/dopamine
+infusion or transcutaneous pacing, COR 2b; normal in athletes and during sleep); AHA 2025 Adult Bradycardia With a Pulse
+Algorithm (compromise = hypotension, altered mental status, shock, ischemic chest discomfort, acute heart failure;
+causes incl. ischemia, beta blockers, hypoxia; atropine 1 mg IV, repeat every 3-5 min, max 3 mg, not in the narration);
+AHA/ACCF/HRS ECG standardization, Part II diagnostic statement list (Circulation 2007;115:1325) for "sinus bradycardia";
+2018 ACC/AHA/HRS bradycardia guideline (<50/min research cut-off; the reel uses the classic <60 definition). Full
+citations with URLs in `rhythms/R11_sinus_brady/script.json` ("sources"). Strip is synthetic.

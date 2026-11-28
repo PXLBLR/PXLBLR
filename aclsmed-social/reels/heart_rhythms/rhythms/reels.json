@@ -640,5 +640,60 @@
    ]
   },
   "beeps_post": true
+ },
+ "R11_sinus_brady": {
+  "out": "heart_sinus_brady.mp4",
+  "title": "SINUS BRADYCARDIA",
+  "badge": "SINUS BRADY",
+  "arrest": false,
+  "hr": "auto",
+  "pre": {
+   "preset": "nsr",
+   "set": {
+    "rate": 75
+   }
+  },
+  "post": {
+   "preset": "sinus-brady"
+  },
+  "heart": "sinus",
+  "tags": [
+   {
+    "text": "SA NODE FIRES SLOWLY",
+    "x": 330,
+    "y": 500,
+    "red": false,
+    "from": "l4+0.4",
+    "to": "end-0.3"
+   }
+  ],
+  "key_tag": {
+   "text": "~42/MIN",
+   "red": false
+  },
+  "sfx": {
+   "onset": [
+    [
+     "whoosh",
+     0,
+     0.45
+    ]
+   ],
+   "key": [
+    [
+     "pop",
+     0,
+     0.25
+    ]
+   ],
+   "action": [
+    [
+     "pop",
+     0,
+     0.25
+    ]
+   ]
+  },
+  "beeps_post": true
  }
 }

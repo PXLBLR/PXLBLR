@@ -1,0 +1,255 @@
+{
+ "id": "R11_sinus_brady",
+ "n": 11,
+ "mode": "full",
+ "duration": 38.71,
+ "onset": 8.68,
+ "key": 14.43,
+ "action": 24.32,
+ "end_card": 31.63,
+ "post_shift": 8.18,
+ "hr_pre": "75",
+ "hr_post": "42",
+ "lines": [
+  {
+   "id": "l1",
+   "text": "This is a normal heartbeat.",
+   "at": 0.75,
+   "end": 2.13
+  },
+  {
+   "id": "l2",
+   "text": "The SA node fires, the signal travels down through the AV node, and both ventricles squeeze together.",
+   "at": 2.55,
+   "end": 8.39
+  },
+  {
+   "id": "l3",
+   "text": "Now, sinus bradycardia.",
+   "at": 8.93,
+   "end": 10.49
+  },
+  {
+   "id": "l4",
+   "text": "Every beat has a P wave before its QRS.",
+   "at": 10.93,
+   "end": 14.0
+  },
+  {
+   "id": "l5",
+   "text": "The SA node fires slowly, under 60 a minute.",
+   "at": 14.43,
+   "end": 17.33
+  },
+  {
+   "id": "l6",
+   "text": "It's often normal, in athletes or sleep, or from beta-blockers, hypoxia, or ischemia.",
+   "at": 17.87,
+   "end": 23.82
+  },
+  {
+   "id": "l7",
+   "text": "If perfusion is poor, give atropine. If it fails, pace, or start an epinephrine or dopamine drip.",
+   "at": 24.32,
+   "end": 31.34
+  },
+  {
+   "id": "l8",
+   "text": "Practice it on ACLSMED Sim. ACLSmed dot com.",
+   "at": 31.93,
+   "end": 36.51
+  }
+ ],
+ "beats": [
+  {
+   "p": -4.975,
+   "q": -4.811,
+   "kind": "normal"
+  },
+  {
+   "p": -4.175,
+   "q": -4.011,
+   "kind": "normal"
+  },
+  {
+   "p": -3.395,
+   "q": -3.231,
+   "kind": "normal"
+  },
+  {
+   "p": -2.612,
+   "q": -2.447,
+   "kind": "normal"
+  },
+  {
+   "p": -1.815,
+   "q": -1.65,
+   "kind": "normal"
+  },
+  {
+   "p": -1.012,
+   "q": -0.848,
+   "kind": "normal"
+  },
+  {
+   "p": -0.191,
+   "q": -0.027,
+   "kind": "normal"
+  },
+  {
+   "p": 0.622,
+   "q": 0.786,
+   "kind": "normal"
+  },
+  {
+   "p": 1.418,
+   "q": 1.582,
+   "kind": "normal"
+  },
+  {
+   "p": 2.195,
+   "q": 2.359,
+   "kind": "normal"
+  },
+  {
+   "p": 2.974,
+   "q": 3.139,
+   "kind": "normal"
+  },
+  {
+   "p": 3.761,
+   "q": 3.925,
+   "kind": "normal"
+  },
+  {
+   "p": 4.581,
+   "q": 4.745,
+   "kind": "normal"
+  },
+  {
+   "p": 5.4,
+   "q": 5.564,
+   "kind": "normal"
+  },
+  {
+   "p": 6.218,
+   "q": 6.382,
+   "kind": "normal"
+  },
+  {
+   "p": 7.02,
+   "q": 7.184,
+   "kind": "normal"
+  },
+  {
+   "p": 7.799,
+   "q": 7.963,
+   "kind": "normal"
+  },
+  {
+   "p": 9.652,
+   "q": 9.816,
+   "kind": "normal"
+  },
+  {
+   "p": 11.039,
+   "q": 11.203,
+   "kind": "normal"
+  },
+  {
+   "p": 12.483,
+   "q": 12.647,
+   "kind": "normal"
+  },
+  {
+   "p": 13.96,
+   "q": 14.124,
+   "kind": "normal"
+  },
+  {
+   "p": 15.359,
+   "q": 15.523,
+   "kind": "normal"
+  },
+  {
+   "p": 16.749,
+   "q": 16.913,
+   "kind": "normal"
+  },
+  {
+   "p": 18.188,
+   "q": 18.352,
+   "kind": "normal"
+  },
+  {
+   "p": 19.652,
+   "q": 19.816,
+   "kind": "normal"
+  },
+  {
+   "p": 21.053,
+   "q": 21.218,
+   "kind": "normal"
+  },
+  {
+   "p": 22.449,
+   "q": 22.613,
+   "kind": "normal"
+  },
+  {
+   "p": 23.888,
+   "q": 24.052,
+   "kind": "normal"
+  },
+  {
+   "p": 25.36,
+   "q": 25.524,
+   "kind": "normal"
+  },
+  {
+   "p": 26.754,
+   "q": 26.919,
+   "kind": "normal"
+  },
+  {
+   "p": 28.163,
+   "q": 28.327,
+   "kind": "normal"
+  },
+  {
+   "p": 29.635,
+   "q": 29.8,
+   "kind": "normal"
+  },
+  {
+   "p": 31.088,
+   "q": 31.252,
+   "kind": "normal"
+  },
+  {
+   "p": 32.488,
+   "q": 32.652,
+   "kind": "normal"
+  },
+  {
+   "p": 33.906,
+   "q": 34.07,
+   "kind": "normal"
+  },
+  {
+   "p": 35.375,
+   "q": 35.539,
+   "kind": "normal"
+  },
+  {
+   "p": 36.811,
+   "q": 36.975,
+   "kind": "normal"
+  },
+  {
+   "p": 38.194,
+   "q": 38.358,
+   "kind": "normal"
+  }
+ ]
+}

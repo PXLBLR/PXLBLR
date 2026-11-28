@@ -98,5 +98,45 @@
     "reviewer": "Mikko Figueroa, RN",
     "date": "2026-10-13",
     "status": "approved"
+  },
+  "EB02_lbbb_vs_rbbb": {
+    "reviewer": "Mikko Figueroa, RN",
+    "date": "2026-11-27",
+    "status": "approved"
+  },
+  "AC03_mock_code_15min": {
+    "reviewer": "Mikko Figueroa, RN",
+    "date": "2026-11-27",
+    "status": "approved"
+  },
+  "CL05_axis_two_leads": {
+    "reviewer": "Mikko Figueroa, RN",
+    "date": "2026-11-27",
+    "status": "approved"
+  },
+  "AC05_debrief_5_questions": {
+    "reviewer": "Mikko Figueroa, RN",
+    "date": "2026-11-27",
+    "status": "approved"
+  },
+  "CL03_work_an_ecg_case": {
+    "reviewer": "Mikko Figueroa, RN",
+    "date": "2026-11-27",
+    "status": "approved"
+  },
+  "AC06_drowning_breaths_first": {
+    "reviewer": "Mikko Figueroa, RN",
+    "date": "2026-11-27",
+    "status": "approved"
+  },
+  "EB03_posterior_mi": {
+    "reviewer": "Mikko Figueroa, RN",
+    "date": "2026-11-27",
+    "status": "approved"
+  },
+  "CL04_conduction_system": {
+    "reviewer": "Mikko Figueroa, RN",
+    "date": "2026-11-27",
+    "status": "approved"
   }
 }
