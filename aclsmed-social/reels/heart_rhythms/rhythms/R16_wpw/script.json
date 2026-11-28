@@ -1,0 +1,80 @@
+{
+ "id": "R16_wpw",
+ "n": 16,
+ "rhythm": "Wolff-Parkinson-White (ventricular pre-excitation)",
+ "voice": "Mikko (narration) v2",
+ "direction": "Calm, warm, confident educator. One continuous read, conversational pace (~150 wpm). Let sentences run into each other; small natural breaths, no robotic gaps. Slight lift on 'Now', settle down on the key line.",
+ "spoken": [
+  [
+   "QRS",
+   "Q-R-S"
+  ],
+  [
+   "PR",
+   "P-R"
+  ],
+  [
+   "AV nodal",
+   "A-V nodal"
+  ]
+ ],
+ "lines": [
+  {
+   "id": "l1",
+   "cue": "pre",
+   "text": "This is a normal heartbeat.",
+   "gap_after": 0.25
+  },
+  {
+   "id": "l2",
+   "cue": "pre",
+   "text": "The SA node fires, the signal travels down through the AV node, and both ventricles squeeze together.",
+   "gap_after": 0.45
+  },
+  {
+   "id": "l3",
+   "cue": "onset",
+   "text": "Now, the Wolff-Parkinson-White pattern.",
+   "gap_after": 0.35
+  },
+  {
+   "id": "l4",
+   "cue": "mech",
+   "text": "An extra pathway skips the AV node's delay.",
+   "gap_after": 0.35
+  },
+  {
+   "id": "l5",
+   "cue": "key",
+   "text": "The ventricles start early: short PR, delta wave, wider QRS.",
+   "gap_after": 0.45
+  },
+  {
+   "id": "l6",
+   "cue": "mech",
+   "text": "If A-fib starts, it can carry dangerously fast beats.",
+   "gap_after": 0.4
+  },
+  {
+   "id": "l7",
+   "cue": "action",
+   "text": "In pre-excited A-fib, avoid AV nodal blockers, even adenosine and amiodarone. Cardiovert if unstable, and get expert help.",
+   "gap_after": 0.5
+  },
+  {
+   "id": "l8",
+   "cue": "end",
+   "text": "Practice it on ACLSMED Sim. ACLSmed dot com.",
+   "gap_after": 1.2
+  }
+ ],
+ "review": "Clinical fact-check 2026-11-27 (fresh-context agent vs AHA 2025 Part 9 Adult ALS + Tachyarrhythmia algorithm, AHA/ACCF/HRS ECG standardization Part III, 2015 ACC/AHA/HRS SVT guideline, 2023 AF guideline) applied: 'Wolff-Parkinson-White' -> 'the Wolff-Parkinson-White pattern' (WPW syndrome = pre-excitation plus SVT/symptoms; the tracing alone is the pattern; title changed to 'WPW PATTERN · PRE-EXCITATION'); 'beside the AV node' -> 'An extra pathway skips the AV node's delay' (no location claim; pathways sit anywhere around the AV rings; the animation still draws it near the node as shorthand); 'AV nodal blockers like adenosine' -> 'AV nodal blockers, even adenosine and amiodarone' (AHA 2025 18.2 rec 3 and 2023 AF 10.6 rec 4 list amiodarone as harmful; 2023 also lists adenosine). No doses. Awaiting RN sign-off. Lines then shortened for length (VO was 44 s): 'a slurred delta wave' -> 'delta wave'; l6 -> 'If A-fib starts, it can carry dangerously fast beats.'",
+ "sources": [
+  "Wigginton JG, Agarwal S, Bartos JA, et al. Part 9: Adult Advanced Life Support: 2025 AHA Guidelines for CPR and ECC. Circulation 2025;152(16 suppl 2):S538-S577. doi:10.1161/CIR.0000000000001376. Section 15 'Wide-Complex Tachycardia' (rec 1 synchronized cardioversion for unstable WCT, COR 1, LOE B-NR; rec 6 no adenosine for irregularly irregular or polymorphic WCT, COR 3: Harm, LOE C-LD; bypass-tract conduction as a cause of wide QRS); Section 18.1 rec 1 (immediate electrical cardioversion for unstable AF/flutter, COR 1, LOE C-LD); Section 18.2 rec 3 (digoxin, nondihydropyridine calcium-channel antagonists, beta-blockers and IV amiodarone should not be given in pre-excited AF/flutter, COR 3: Harm, LOE C-LD). https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+  "AHA 2025 Adult Tachyarrhythmia With a Pulse Algorithm (Part 9 Figure 6): synchronized cardioversion if the tachyarrhythmia causes hypotension, altered mental status, shock, ischemic chest discomfort or acute heart failure; wide QRS stable: adenosine only if regular and monomorphic, expert consultation. https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-Tachycardia-250514.pdf",
+  "Surawicz B et al. AHA/ACCF/HRS Recommendations for the Standardization and Interpretation of the Electrocardiogram, Part III: Intraventricular Conduction Disturbances. Circulation 2009;119:e235-e240. doi:10.1161/CIRCULATIONAHA.108.191095. Section 'Ventricular Preexcitation of Wolff-Parkinson-White Type' (PR <120 ms in sinus rhythm, slurred initial QRS/delta wave, QRS >120 ms, secondary ST-T changes; 'WPW pattern and syndrome'). https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.108.191095",
+  "Page RL et al. 2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia. Circulation 2016;133:e506-e574. doi:10.1161/CIR.0000000000000311. Definitions (pre-excitation pattern; WPW syndrome = pre-excitation plus SVT or symptoms); Section 6 (pathways connect atrium and ventricle bypassing the AV node; AF can conduct extremely rapidly over a manifest pathway, risk of VF/SCD); Section 6.1.1 (synchronized cardioversion for unstable pre-excited AF, COR I, LOE B-NR; ibutilide or IV procainamide if stable, COR I, LOE C-LD; IV digoxin, IV amiodarone, beta blockers, diltiazem, verapamil potentially harmful, COR III: Harm, LOE C-LD). https://www.ahajournals.org/doi/10.1161/CIR.0000000000000311",
+  "Joglar JA et al. 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation. Circulation 2024;149:e1-e156. doi:10.1161/CIR.0000000000001193. Section 10.6 'WPW and Preexcitation Syndromes' (rec 1 electrical cardioversion for unstable pre-excited AF, COR 1, LOE B-NR; rec 2 catheter ablation, COR 1; rec 3 IV ibutilide or procainamide if stable, COR 1, LOE C-LD; rec 4 verapamil, diltiazem, amiodarone, digoxin, adenosine, beta blockers contraindicated in pre-excited AF, COR 3: Harm, LOE B-NR). https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193",
+  "Strip: synthetic lead II from ECGSim preset 'wpw-b' (sinus 72/min, PR 0.09 s, delta wave, QRS 0.14-0.15 s)."
+ ]
+}

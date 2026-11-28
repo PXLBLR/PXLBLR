@@ -1,0 +1,340 @@
+{
+ "id": "R13_first_degree",
+ "n": 13,
+ "mode": "full",
+ "duration": 38.73,
+ "onset": 8.68,
+ "key": 17.77,
+ "action": 26.45,
+ "end_card": 31.65,
+ "post_shift": 8.18,
+ "hr_pre": "75",
+ "hr_post": "74",
+ "lines": [
+  {
+   "id": "l1",
+   "text": "This is a normal heartbeat.",
+   "at": 0.76,
+   "end": 2.13
+  },
+  {
+   "id": "l2",
+   "text": "The SA node fires, the signal travels down through the AV node, and both ventricles squeeze together.",
+   "at": 2.55,
+   "end": 8.39
+  },
+  {
+   "id": "l3",
+   "text": "Now, first-degree AV block.",
+   "at": 8.93,
+   "end": 11.53
+  },
+  {
+   "id": "l4",
+   "text": "Every signal still gets through, but each one is held up longer, usually in the AV node.",
+   "at": 11.99,
+   "end": 17.34
+  },
+  {
+   "id": "l5",
+   "text": "The PR interval is longer than 200 milliseconds, the same on every beat.",
+   "at": 17.77,
+   "end": 21.9
+  },
+  {
+   "id": "l6",
+   "text": "It can be normal in athletes, or come from drugs like beta-blockers.",
+   "at": 22.43,
+   "end": 25.95
+  },
+  {
+   "id": "l7",
+   "text": "It usually needs no treatment. Check the patient, review their meds, and keep watching.",
+   "at": 26.45,
+   "end": 31.36
+  },
+  {
+   "id": "l8",
+   "text": "Practice it on ACLSMED Sim. ACLSmed dot com.",
+   "at": 31.95,
+   "end": 36.53
+  }
+ ],
+ "beats": [
+  {
+   "p": -4.975,
+   "q": -4.811,
+   "kind": "normal"
+  },
+  {
+   "p": -4.175,
+   "q": -4.011,
+   "kind": "normal"
+  },
+  {
+   "p": -3.395,
+   "q": -3.231,
+   "kind": "normal"
+  },
+  {
+   "p": -2.612,
+   "q": -2.447,
+   "kind": "normal"
+  },
+  {
+   "p": -1.815,
+   "q": -1.65,
+   "kind": "normal"
+  },
+  {
+   "p": -1.012,
+   "q": -0.848,
+   "kind": "normal"
+  },
+  {
+   "p": -0.191,
+   "q": -0.027,
+   "kind": "normal"
+  },
+  {
+   "p": 0.622,
+   "q": 0.786,
+   "kind": "normal"
+  },
+  {
+   "p": 1.418,
+   "q": 1.582,
+   "kind": "normal"
+  },
+  {
+   "p": 2.195,
+   "q": 2.359,
+   "kind": "normal"
+  },
+  {
+   "p": 2.974,
+   "q": 3.139,
+   "kind": "normal"
+  },
+  {
+   "p": 3.761,
+   "q": 3.925,
+   "kind": "normal"
+  },
+  {
+   "p": 4.581,
+   "q": 4.745,
+   "kind": "normal"
+  },
+  {
+   "p": 5.4,
+   "q": 5.564,
+   "kind": "normal"
+  },
+  {
+   "p": 6.218,
+   "q": 6.382,
+   "kind": "normal"
+  },
+  {
+   "p": 7.02,
+   "q": 7.184,
+   "kind": "normal"
+  },
+  {
+   "p": 7.799,
+   "q": 7.963,
+   "kind": "normal"
+  },
+  {
+   "p": 9.087,
+   "q": 9.407,
+   "kind": "normal"
+  },
+  {
+   "p": 9.906,
+   "q": 10.226,
+   "kind": "normal"
+  },
+  {
+   "p": 10.698,
+   "q": 11.018,
+   "kind": "normal"
+  },
+  {
+   "p": 11.494,
+   "q": 11.814,
+   "kind": "normal"
+  },
+  {
+   "p": 12.312,
+   "q": 12.632,
+   "kind": "normal"
+  },
+  {
+   "p": 13.135,
+   "q": 13.455,
+   "kind": "normal"
+  },
+  {
+   "p": 13.959,
+   "q": 14.279,
+   "kind": "normal"
+  },
+  {
+   "p": 14.755,
+   "q": 15.075,
+   "kind": "normal"
+  },
+  {
+   "p": 15.543,
+   "q": 15.863,
+   "kind": "normal"
+  },
+  {
+   "p": 16.345,
+   "q": 16.665,
+   "kind": "normal"
+  },
+  {
+   "p": 17.174,
+   "q": 17.494,
+   "kind": "normal"
+  },
+  {
+   "p": 17.996,
+   "q": 18.316,
+   "kind": "normal"
+  },
+  {
+   "p": 18.81,
+   "q": 19.13,
+   "kind": "normal"
+  },
+  {
+   "p": 19.595,
+   "q": 19.915,
+   "kind": "normal"
+  },
+  {
+   "p": 20.397,
+   "q": 20.717,
+   "kind": "normal"
+  },
+  {
+   "p": 21.229,
+   "q": 21.549,
+   "kind": "normal"
+  },
+  {
+   "p": 22.062,
+   "q": 22.382,
+   "kind": "normal"
+  },
+  {
+   "p": 22.879,
+   "q": 23.199,
+   "kind": "normal"
+  },
+  {
+   "p": 23.674,
+   "q": 23.994,
+   "kind": "normal"
+  },
+  {
+   "p": 24.47,
+   "q": 24.79,
+   "kind": "normal"
+  },
+  {
+   "p": 25.284,
+   "q": 25.604,
+   "kind": "normal"
+  },
+  {
+   "p": 26.113,
+   "q": 26.433,
+   "kind": "normal"
+  },
+  {
+   "p": 26.925,
+   "q": 27.245,
+   "kind": "normal"
+  },
+  {
+   "p": 27.717,
+   "q": 28.037,
+   "kind": "normal"
+  },
+  {
+   "p": 28.516,
+   "q": 28.836,
+   "kind": "normal"
+  },
+  {
+   "p": 29.327,
+   "q": 29.647,
+   "kind": "normal"
+  },
+  {
+   "p": 30.156,
+   "q": 30.476,
+   "kind": "normal"
+  },
+  {
+   "p": 30.974,
+   "q": 31.294,
+   "kind": "normal"
+  },
+  {
+   "p": 31.775,
+   "q": 32.095,
+   "kind": "normal"
+  },
+  {
+   "p": 32.568,
+   "q": 32.888,
+   "kind": "normal"
+  },
+  {
+   "p": 33.38,
+   "q": 33.7,
+   "kind": "normal"
+  },
+  {
+   "p": 34.202,
+   "q": 34.522,
+   "kind": "normal"
+  },
+  {
+   "p": 35.041,
+   "q": 35.361,
+   "kind": "normal"
+  },
+  {
+   "p": 35.841,
+   "q": 36.161,
+   "kind": "normal"
+  },
+  {
+   "p": 36.631,
+   "q": 36.951,
+   "kind": "normal"
+  },
+  {
+   "p": 37.428,
+   "q": 37.748,
+   "kind": "normal"
+  },
+  {
+   "p": 38.243,
+   "q": 38.563,
+   "kind": "normal"
+  },
+  {
+   "p": 39.074,
+   "q": 39.394,
+   "kind": "normal"
+  }
+ ]
+}

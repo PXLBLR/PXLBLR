@@ -34,6 +34,10 @@ const SA = [248, 640];
 const AV = [395, 775];
 const BLOCK = [470, 830]; // just below the AV node, where a Mobitz II / CHB signal stops
 const VENT_ORIGIN = [620, 1330]; // ventricular escape focus (CHB)
+const PVC_ORIGIN = [450, 1230]; // one ectopic focus in the right ventricle (bigeminy)
+// WPW: an accessory pathway drawn as a conduction line (overlay only, no anatomy) from the low right atrium, across the
+// AV ring next to the AV node, into the ventricle. Its lower end is where pre-excitation (the delta wave) starts.
+const ACC = [[322, 812], [318, 900], [332, 985], [350, 1065]];
 const P_ATRIA = [[248, 640], [212, 705], [232, 795], [320, 805], [395, 775]];
 const P_LV = [[395, 775], [600, 880], [690, 1050], [790, 1290], [870, 1420], [990, 1380], [1050, 1120], [1030, 900]];
 const P_RV = [[690, 1050], [700, 1240], [600, 1380], [400, 1250]];
@@ -83,44 +87,91 @@ const Heart: React.FC<{ t: number; tl: any; mode: string }> = ({ t, tl, mode }) 
   // SA 0-0.05 s, atria 0-0.16 s, AV node 0.14 s -> QRS, ventricles QRS-0.03 -> +0.10, squeeze peak QRS+0.1.
   const squeezeGain = m === 'pea' ? 0.25 : m === 'pvt' ? 0.3 : m === 'svt' ? 0.75 : 1;
   const conduct = !['vf', 'torsades', 'asystole'].includes(m);
+  const holdMode = m === 'avb1' || m === 'wenckebach';
+  const wpw = m === 'wpw';
+  // AV-node hold (1st degree, Wenckebach): the AV spark swells and an arc fills while the node holds the signal;
+  // a full circle = 0.25 s of hold, so the arc's length shows the PR delay beat by beat.
+  const holdArc = (dp: number, key: string) => {
+    const frac = Math.max(0, Math.min(1, (dp - 0.12) / 0.25));
+    const C = 2 * Math.PI * 60;
+    return (
+      <g key={key}>
+        <circle cx={AV[0]} cy={AV[1]} r={60} fill="none" stroke="#FFD36B" strokeOpacity={0.25} strokeWidth={8} />
+        <circle cx={AV[0]} cy={AV[1]} r={60} fill="none" stroke="#FFE27A" strokeWidth={10} strokeLinecap="round"
+          strokeDasharray={`${frac * C} ${C}`} transform={`rotate(-90 ${AV[0]} ${AV[1]})`} filter="url(#glow)" />
+        <circle cx={AV[0]} cy={AV[1]} r={60} fill="none" stroke="#FFF3B0" strokeWidth={5} strokeLinecap="round"
+          strokeDasharray={`${frac * C} ${C}`} transform={`rotate(-90 ${AV[0]} ${AV[1]})`} />
+        {spark(AV, 30 + 14 * frac, 1, `${key}s`)}
+      </g>
+    );
+  };
   if (conduct) {
     for (const [i, b] of beats.entries()) {
       const start = b.p ?? (b.q as number) - 0.1;
       if (start > t || t - start > 1.0) continue;
       if ((b.p ?? b.q ?? 0) >= tl.onset !== post) continue; // pre beats before the onset, post beats after
+      // WPW: the ventricles' normal (tree) activation follows the AV node at p + 0.15; the pathway pre-excites earlier.
+      const qTree = wpw && b.p !== null ? b.p + 0.15 : b.q;
       if (b.p !== null) {
         const dp = t - b.p;
+        const atria = wpw ? 0.10 : 0.16; // WPW: atrial wave drawn faster so it reaches the pathway before the delta
         if (dp >= 0 && dp < 0.05) els.push(spark(SA, 34, 1 - dp / 0.05, `sa${i}`));
-        if (dp >= 0 && dp < 0.16) els.push(spark(along(P_ATRIA, dp / 0.16), 22, 0.95, `a${i}`));
-        if (b.q !== null && dp > 0.14 && t < b.q) els.push(spark(AV, 30, 1, `av${i}`));
+        if (dp >= 0 && dp < atria) els.push(spark(along(P_ATRIA, dp / atria), 22, 0.95, `a${i}`));
+        if (wpw) {
+          if (dp > 0.10 && dp < 0.15) els.push(spark(AV, 30, 1, `av${i}`));
+          if (dp > 0.065 && dp < 0.10) els.push(spark(along(ACC, (dp - 0.065) / 0.035), 24, 1, `ap${i}`));
+          // pre-excitation: activation spreads muscle to muscle from the pathway's ventricular end (the delta wave)
+          const v = (dp - 0.10) / 0.16;
+          if (v >= 0 && v < 1) {
+            els.push(<circle key={`pe${i}`} cx={ACC[3][0]} cy={ACC[3][1]} r={24 + 240 * v} fill="none" stroke="#FFE27A"
+              strokeWidth={22 * (1 - v) + 4} opacity={0.75 * (1 - v)} filter="url(#glow)" clipPath="url(#vent)" />);
+            if (v < 0.3) els.push(spark(ACC[3], 30, 1, `pi${i}`));
+          }
+        } else if (holdMode && b.q !== null && dp > 0.12 && t < b.q) {
+          els.push(holdArc(dp, `hold${i}`));
+        } else if (b.q !== null && dp > 0.14 && t < b.q) els.push(spark(AV, 30, 1, `av${i}`));
         if (b.q === null) {
-          if (dp > 0.14 && dp < 0.2) els.push(spark(AV, 30, 1, `av${i}`));
-          // blocked: the signal dies just below the AV node
-          const k = interpolate(dp, [0.18, 0.24, 0.5], [0, 1, 0], clamp);
+          // Wenckebach: the node holds this one longest, then lets it die AT the node. Mobitz II / CHB: the signal
+          // dies just below the AV node. PVC bigeminy: the sinus P after a PVC finds the node refractory (no X).
+          const wk = m === 'wenckebach';
+          if (wk && dp > 0.12 && dp < 0.40) els.push(holdArc(dp, `hold${i}`));
+          else if (!wk && dp > 0.14 && dp < 0.2) els.push(spark(AV, 30, 1, `av${i}`));
+          const X = wk ? AV : BLOCK;
+          const k = m === 'pvc' ? 0 : wk ? interpolate(dp, [0.37, 0.43, 0.75], [0, 1, 0], clamp) : interpolate(dp, [0.18, 0.24, 0.5], [0, 1, 0], clamp);
           if (k > 0) {
             els.push(<g key={`x${i}`} opacity={k}>
-              <circle cx={BLOCK[0]} cy={BLOCK[1]} r={34} fill="none" stroke={RED} strokeWidth={9} />
-              <path d={`M${BLOCK[0] - 20} ${BLOCK[1] - 20}L${BLOCK[0] + 20} ${BLOCK[1] + 20}M${BLOCK[0] + 20} ${BLOCK[1] - 20}L${BLOCK[0] - 20} ${BLOCK[1] + 20}`} stroke={RED} strokeWidth={9} strokeLinecap="round" />
+              <circle cx={X[0]} cy={X[1]} r={34} fill="none" stroke={RED} strokeWidth={9} />
+              <path d={`M${X[0] - 20} ${X[1] - 20}L${X[0] + 20} ${X[1] + 20}M${X[0] + 20} ${X[1] - 20}L${X[0] - 20} ${X[1] + 20}`} stroke={RED} strokeWidth={9} strokeLinecap="round" />
             </g>);
           }
         }
       }
       if (b.q !== null) {
         const dq = t - b.q;
+        const dT = t - (qTree as number);
         const fromVent = b.kind === 'vent';
         if (b.p === null && !fromVent && dq > -0.06 && dq < 0) els.push(spark(AV, 30, 1, `avq${i}`));
-        if (!fromVent && dq > -0.03 && dq < 0.10) {
-          const v = (dq + 0.03) / 0.13;
+        if (m === 'junctional' && b.p === null && !fromVent) {
+          // the beat starts in the AV junction: a pulse rings out from the node...
+          const u = (dq + 0.08) / 0.24;
+          if (u >= 0 && u < 1) els.push(<circle key={`jx${i}`} cx={AV[0]} cy={AV[1]} r={30 + 110 * u} fill="none" stroke="#FFE27A"
+            strokeWidth={14 * (1 - u) + 3} opacity={0.8 * (1 - u)} filter="url(#glow)" />);
+          // ...and the atria are activated backwards (retrograde P, just after the QRS), up toward a silent SA node
+          if (dq > 0.05 && dq < 0.19) els.push(spark(along(P_ATRIA, 1 - (dq - 0.05) / 0.14 * 0.85), 22, 0.95, `ra${i}`, '#FFC27A'));
+        }
+        if (!fromVent && dT > -0.03 && dT < 0.10) {
+          const v = (dT + 0.03) / 0.13;
           els.push(spark(along(P_LV, v), 22, 0.95, `lv${i}`), spark(along(P_RV, v * 1.6), 20, 0.9, `rv${i}`));
         }
         if (fromVent && dq > -0.03 && dq < 0.25 && m !== 'pvt') {
           const v = (dq + 0.03) / 0.28;
-          els.push(<circle key={`ve${i}`} cx={VENT_ORIGIN[0]} cy={VENT_ORIGIN[1]} r={30 + 380 * v} fill="none" stroke="#FFE27A"
+          const O = m === 'pvc' ? PVC_ORIGIN : VENT_ORIGIN;
+          els.push(<circle key={`ve${i}`} cx={O[0]} cy={O[1]} r={30 + 380 * v} fill="none" stroke="#FFE27A"
             strokeWidth={26 * (1 - v) + 4} opacity={0.75 * (1 - v)} filter="url(#glow)" clipPath="url(#vent)" />);
-          if (dq < 0.06) els.push(spark(VENT_ORIGIN, 34, 1, `vo${i}`));
+          if (dq < 0.06) els.push(spark(O, 34, 1, `vo${i}`));
         }
         glow = Math.max(glow, interpolate(dq, [0, 0.06, 0.25], [0, 1, 0], clamp));
-        squeeze = Math.max(squeeze, interpolate(dq, [0.02, 0.1, 0.35], [0, 1, 0], clamp) * squeezeGain);
+        squeeze = Math.max(squeeze, interpolate(dq, [0.02, 0.1, 0.35], [0, 1, 0], clamp) * squeezeGain * (m === 'pvc' && fromVent ? 0.6 : 1));
       }
     }
   }
@@ -150,6 +201,18 @@ const Heart: React.FC<{ t: number; tl: any; mode: string }> = ({ t, tl, mode }) 
           <clipPath id="vent"><polygon points={VENTRICLES} /></clipPath>
           <clipPath id="atria">{ATRIA.map((p) => <polygon key={p} points={p} />)}</clipPath>
         </defs>
+        {mode === 'wpw' && post && (
+          // the accessory pathway: a glowing conduction line in the same yellow as the conduction system
+          <g opacity={interpolate(t, [tl.onset, tl.onset + 0.6], [0, 1], clamp)}>
+            {/* drawn like the picture's own conduction lines: dark outline, yellow core, plus the overlay glow */}
+            <polyline points={ACC.map((p) => p.join(',')).join(' ')} fill="none" stroke="#7A2E12" strokeWidth={17} strokeOpacity={0.7}
+              strokeLinecap="round" strokeLinejoin="round" />
+            <polyline points={ACC.map((p) => p.join(',')).join(' ')} fill="none" stroke="#FFC93C" strokeWidth={10}
+              strokeLinecap="round" strokeLinejoin="round" />
+            <polyline points={ACC.map((p) => p.join(',')).join(' ')} fill="none" stroke="#FFD36B" strokeWidth={26} strokeOpacity={0.45}
+              strokeLinecap="round" strokeLinejoin="round" filter="url(#glow)" style={{ mixBlendMode: 'screen' }} />
+          </g>
+        )}
         {conduct && (
           <g style={{ mixBlendMode: 'screen' }}>
             {els}

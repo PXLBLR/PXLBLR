@@ -1,0 +1,66 @@
+{
+ "take": 0,
+ "sent": "This is a normal heartbeat. [pause 0.3] The S-A node fires, the signal travels down through the A-V node, and both ventricles squeeze together. [pause 0.45] Now, the Wolff-Parkinson-White pattern. [pause 0.35] An extra pathway skips the A-V node's delay. [pause 0.35] The ventricles start early: short P-R, delta wave, wider Q-R-S. [pause 0.45] If A-fib starts, it can carry dangerously fast beats. [pause 0.4] In pre-excited A-fib, avoid A-V nodal blockers, even adenosine and amiodarone. [pause 0.35] Cardiovert if unstable, and get expert help. [pause 0.5] Practice it on A-C-L-S med Sim. [pause 0.35] A-C-L-S med dot com. [pause 1.2]",
+ "chunks": [
+  {
+   "i": 0,
+   "text": "This is a normal heartbeat.",
+   "dur": 1.49,
+   "gap": 0.3
+  },
+  {
+   "i": 1,
+   "text": "The S-A node fires, the signal travels down through the A-V node, and both ventricles squeeze together.",
+   "dur": 5.94,
+   "gap": 0.45
+  },
+  {
+   "i": 2,
+   "text": "Now, the Wolff-Parkinson-White pattern.",
+   "dur": 2.56,
+   "gap": 0.35
+  },
+  {
+   "i": 3,
+   "text": "An extra pathway skips the A-V node's delay.",
+   "dur": 2.82,
+   "gap": 0.35
+  },
+  {
+   "i": 4,
+   "text": "The ventricles start early: short P-R, delta wave, wider Q-R-S.",
+   "dur": 5.15,
+   "gap": 0.45
+  },
+  {
+   "i": 5,
+   "text": "If A-fib starts, it can carry dangerously fast beats.",
+   "dur": 3.89,
+   "gap": 0.4
+  },
+  {
+   "i": 6,
+   "text": "In pre-excited A-fib, avoid A-V nodal blockers, even adenosine and amiodarone.",
+   "dur": 5.99,
+   "gap": 0.35
+  },
+  {
+   "i": 7,
+   "text": "Cardiovert if unstable, and get expert help.",
+   "dur": 3.25,
+   "gap": 0.5
+  },
+  {
+   "i": 8,
+   "text": "Practice it on A-C-L-S med Sim.",
+   "dur": 2.06,
+   "gap": 0.35
+  },
+  {
+   "i": 9,
+   "text": "A-C-L-S med dot com.",
+   "dur": 2.26,
+   "gap": 1.2
+  }
+ ]
+}

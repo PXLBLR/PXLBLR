@@ -1,0 +1,72 @@
+{
+ "take": 0,
+ "sent": "This is a normal heartbeat. [pause 0.3] The S-A node fires, the signal travels down through the A-V node, and both ventricles squeeze together. [pause 0.45] Now, Wenckebach, or Mobitz type one. [pause 0.35] The A-V node holds each signal longer than the last. [pause 0.35] The P-R gets longer and longer, until a P wave doesn't get through and a beat drops. [pause 0.45] Then it resets. [pause 0.35] It's usually in the A-V node, and often benign. [pause 0.4] If it's causing poor perfusion, give atropine. [pause 0.35] If that fails, pace, or start an epinephrine or dopamine drip. [pause 0.5] Practice it on A-C-L-S med Sim. [pause 0.35] A-C-L-S med dot com. [pause 1.2]",
+ "chunks": [
+  {
+   "i": 0,
+   "text": "This is a normal heartbeat.",
+   "dur": 1.49,
+   "gap": 0.3
+  },
+  {
+   "i": 1,
+   "text": "The S-A node fires, the signal travels down through the A-V node, and both ventricles squeeze together.",
+   "dur": 5.94,
+   "gap": 0.45
+  },
+  {
+   "i": 2,
+   "text": "Now, Wenckebach, or Mobitz type one.",
+   "dur": 3.07,
+   "gap": 0.35
+  },
+  {
+   "i": 3,
+   "text": "The A-V node holds each signal longer than the last.",
+   "dur": 3.14,
+   "gap": 0.35
+  },
+  {
+   "i": 4,
+   "text": "The P-R gets longer and longer, until a P wave doesn't get through and a beat drops.",
+   "dur": 5.44,
+   "gap": 0.45
+  },
+  {
+   "i": 5,
+   "text": "Then it resets.",
+   "dur": 1.74,
+   "gap": 0.35
+  },
+  {
+   "i": 6,
+   "text": "It's usually in the A-V node, and often benign.",
+   "dur": 2.74,
+   "gap": 0.4
+  },
+  {
+   "i": 7,
+   "text": "If it's causing poor perfusion, give atropine.",
+   "dur": 2.46,
+   "gap": 0.35
+  },
+  {
+   "i": 8,
+   "text": "If that fails, pace, or start an epinephrine or dopamine drip.",
+   "dur": 4.53,
+   "gap": 0.5
+  },
+  {
+   "i": 9,
+   "text": "Practice it on A-C-L-S med Sim.",
+   "dur": 2.06,
+   "gap": 0.35
+  },
+  {
+   "i": 10,
+   "text": "A-C-L-S med dot com.",
+   "dur": 2.26,
+   "gap": 1.2
+  }
+ ]
+}

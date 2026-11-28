@@ -1,0 +1,445 @@
+{
+ "id": "R15_pvc_bigeminy",
+ "n": 15,
+ "mode": "full",
+ "duration": 40.42,
+ "onset": 8.67,
+ "key": 14.91,
+ "action": 28.86,
+ "end_card": 33.34,
+ "post_shift": 8.17,
+ "hr_pre": "75",
+ "hr_post": "73",
+ "lines": [
+  {
+   "id": "l1",
+   "text": "This is a normal heartbeat.",
+   "at": 0.76,
+   "end": 2.13
+  },
+  {
+   "id": "l2",
+   "text": "The SA node fires, the signal travels down through the AV node, and both ventricles squeeze together.",
+   "at": 2.55,
+   "end": 8.39
+  },
+  {
+   "id": "l3",
+   "text": "Now, ventricular bigeminy.",
+   "at": 8.92,
+   "end": 10.49
+  },
+  {
+   "id": "l4",
+   "text": "Every other beat fires early, from one spot in the ventricle.",
+   "at": 10.98,
+   "end": 14.48
+  },
+  {
+   "id": "l5",
+   "text": "It skips the normal pathway, so the QRS is wide, with no P wave before it.",
+   "at": 14.91,
+   "end": 20.33
+  },
+  {
+   "id": "l6",
+   "text": "A pause usually follows each one. Causes include low potassium or magnesium, hypoxia, ischemia, and stimulants.",
+   "at": 20.94,
+   "end": 28.32
+  },
+  {
+   "id": "l7",
+   "text": "Assess the patient and look for a cause. Watch for runs of V-tach.",
+   "at": 28.86,
+   "end": 33.06
+  },
+  {
+   "id": "l8",
+   "text": "Practice it on ACLSMED Sim. ACLSmed dot com.",
+   "at": 33.64,
+   "end": 38.22
+  }
+ ],
+ "beats": [
+  {
+   "p": -4.975,
+   "q": -4.811,
+   "kind": "normal"
+  },
+  {
+   "p": -4.175,
+   "q": -4.011,
+   "kind": "normal"
+  },
+  {
+   "p": -3.395,
+   "q": -3.231,
+   "kind": "normal"
+  },
+  {
+   "p": -2.612,
+   "q": -2.447,
+   "kind": "normal"
+  },
+  {
+   "p": -1.815,
+   "q": -1.65,
+   "kind": "normal"
+  },
+  {
+   "p": -1.012,
+   "q": -0.848,
+   "kind": "normal"
+  },
+  {
+   "p": -0.191,
+   "q": -0.027,
+   "kind": "normal"
+  },
+  {
+   "p": 0.622,
+   "q": 0.786,
+   "kind": "normal"
+  },
+  {
+   "p": 1.418,
+   "q": 1.582,
+   "kind": "normal"
+  },
+  {
+   "p": 2.195,
+   "q": 2.359,
+   "kind": "normal"
+  },
+  {
+   "p": 2.974,
+   "q": 3.139,
+   "kind": "normal"
+  },
+  {
+   "p": 3.761,
+   "q": 3.925,
+   "kind": "normal"
+  },
+  {
+   "p": 4.581,
+   "q": 4.745,
+   "kind": "normal"
+  },
+  {
+   "p": 5.4,
+   "q": 5.564,
+   "kind": "normal"
+  },
+  {
+   "p": 6.218,
+   "q": 6.382,
+   "kind": "normal"
+  },
+  {
+   "p": 7.02,
+   "q": 7.184,
+   "kind": "normal"
+  },
+  {
+   "p": 7.799,
+   "q": 7.963,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 8.732,
+   "kind": "vent"
+  },
+  {
+   "p": 9.029,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 9.841,
+   "q": 10.006,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 10.386,
+   "kind": "vent"
+  },
+  {
+   "p": 10.658,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 11.491,
+   "q": 11.655,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 12.034,
+   "kind": "vent"
+  },
+  {
+   "p": 12.329,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 13.185,
+   "q": 13.349,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 13.728,
+   "kind": "vent"
+  },
+  {
+   "p": 14.027,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 14.851,
+   "q": 15.015,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 15.391,
+   "kind": "vent"
+  },
+  {
+   "p": 15.658,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 16.474,
+   "q": 16.638,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 17.015,
+   "kind": "vent"
+  },
+  {
+   "p": 17.302,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 18.162,
+   "q": 18.327,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 18.706,
+   "kind": "vent"
+  },
+  {
+   "p": 19.013,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 19.855,
+   "q": 20.019,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 20.392,
+   "kind": "vent"
+  },
+  {
+   "p": 20.679,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 21.49,
+   "q": 21.654,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 22.024,
+   "kind": "vent"
+  },
+  {
+   "p": 22.316,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 23.165,
+   "q": 23.329,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 23.705,
+   "kind": "vent"
+  },
+  {
+   "p": 24.025,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 24.87,
+   "q": 25.034,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 25.407,
+   "kind": "vent"
+  },
+  {
+   "p": 25.693,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 26.497,
+   "q": 26.661,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 27.034,
+   "kind": "vent"
+  },
+  {
+   "p": 27.307,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 28.147,
+   "q": 28.311,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 28.69,
+   "kind": "vent"
+  },
+  {
+   "p": 28.999,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 29.853,
+   "q": 30.017,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 30.39,
+   "kind": "vent"
+  },
+  {
+   "p": 30.685,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 31.505,
+   "q": 31.669,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 32.044,
+   "kind": "vent"
+  },
+  {
+   "p": 32.32,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 33.149,
+   "q": 33.313,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 33.685,
+   "kind": "vent"
+  },
+  {
+   "p": 33.983,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 34.845,
+   "q": 35.009,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 35.387,
+   "kind": "vent"
+  },
+  {
+   "p": 35.689,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 36.523,
+   "q": 36.687,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 37.062,
+   "kind": "vent"
+  },
+  {
+   "p": 37.338,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 38.143,
+   "q": 38.307,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 38.681,
+   "kind": "vent"
+  },
+  {
+   "p": 38.967,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 39.805,
+   "q": 39.97,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 40.347,
+   "kind": "vent"
+  },
+  {
+   "p": 40.654,
+   "q": null,
+   "kind": "blocked"
+  }
+ ]
+}

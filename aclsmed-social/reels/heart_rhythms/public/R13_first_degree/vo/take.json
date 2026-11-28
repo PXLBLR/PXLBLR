@@ -1,0 +1,66 @@
+{
+ "take": 0,
+ "sent": "This is a normal heartbeat. [pause 0.3] The S-A node fires, the signal travels down through the A-V node, and both ventricles squeeze together. [pause 0.45] Now, first-degree A-V block. [pause 0.35] Every signal still gets through, but each one is held up longer, usually in the A-V node. [pause 0.35] The P-R interval is longer than 200 milliseconds, the same on every beat. [pause 0.45] It can be normal in athletes, or come from drugs like beta-blockers. [pause 0.4] It usually needs no treatment. [pause 0.35] Check the patient, review their meds, and keep watching. [pause 0.5] Practice it on A-C-L-S med Sim. [pause 0.35] A-C-L-S med dot com. [pause 1.2]",
+ "chunks": [
+  {
+   "i": 0,
+   "text": "This is a normal heartbeat.",
+   "dur": 1.49,
+   "gap": 0.3
+  },
+  {
+   "i": 1,
+   "text": "The S-A node fires, the signal travels down through the A-V node, and both ventricles squeeze together.",
+   "dur": 5.94,
+   "gap": 0.45
+  },
+  {
+   "i": 2,
+   "text": "Now, first-degree A-V block.",
+   "dur": 2.69,
+   "gap": 0.35
+  },
+  {
+   "i": 3,
+   "text": "Every signal still gets through, but each one is held up longer, usually in the A-V node.",
+   "dur": 5.45,
+   "gap": 0.35
+  },
+  {
+   "i": 4,
+   "text": "The P-R interval is longer than 200 milliseconds, the same on every beat.",
+   "dur": 4.21,
+   "gap": 0.45
+  },
+  {
+   "i": 5,
+   "text": "It can be normal in athletes, or come from drugs like beta-blockers.",
+   "dur": 3.62,
+   "gap": 0.4
+  },
+  {
+   "i": 6,
+   "text": "It usually needs no treatment.",
+   "dur": 1.85,
+   "gap": 0.35
+  },
+  {
+   "i": 7,
+   "text": "Check the patient, review their meds, and keep watching.",
+   "dur": 2.8,
+   "gap": 0.5
+  },
+  {
+   "i": 8,
+   "text": "Practice it on A-C-L-S med Sim.",
+   "dur": 2.06,
+   "gap": 0.35
+  },
+  {
+   "i": 9,
+   "text": "A-C-L-S med dot com.",
+   "dur": 2.26,
+   "gap": 1.2
+  }
+ ]
+}

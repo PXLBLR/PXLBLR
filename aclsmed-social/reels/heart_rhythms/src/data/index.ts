@@ -20,6 +20,16 @@ import t9 from './R10_chb.timeline.json';
 import s9 from './R10_chb.strips.json';
 import t10 from './R11_sinus_brady.timeline.json';
 import s10 from './R11_sinus_brady.strips.json';
+import t11 from './R12_junctional.timeline.json';
+import s11 from './R12_junctional.strips.json';
+import t12 from './R13_first_degree.timeline.json';
+import s12 from './R13_first_degree.strips.json';
+import t13 from './R14_wenckebach.timeline.json';
+import s13 from './R14_wenckebach.strips.json';
+import t14 from './R15_pvc_bigeminy.timeline.json';
+import s14 from './R15_pvc_bigeminy.strips.json';
+import t15 from './R16_wpw.timeline.json';
+import s15 from './R16_wpw.strips.json';
 
 export const DATA: Record<string, { timeline: any; strips: any }> = {
   R01_vfib: { timeline: t0, strips: null },
@@ -33,4 +43,9 @@ export const DATA: Record<string, { timeline: any; strips: any }> = {
   R09_mobitz2: { timeline: t8, strips: s8 },
   R10_chb: { timeline: t9, strips: s9 },
   R11_sinus_brady: { timeline: t10, strips: s10 },
+  R12_junctional: { timeline: t11, strips: s11 },
+  R13_first_degree: { timeline: t12, strips: s12 },
+  R14_wenckebach: { timeline: t13, strips: s13 },
+  R15_pvc_bigeminy: { timeline: t14, strips: s14 },
+  R16_wpw: { timeline: t15, strips: s15 },
 };

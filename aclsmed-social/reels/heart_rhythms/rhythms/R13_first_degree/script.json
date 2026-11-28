@@ -1,0 +1,79 @@
+{
+ "id": "R13_first_degree",
+ "n": 13,
+ "rhythm": "First-degree AV block",
+ "voice": "Mikko (narration) v2",
+ "direction": "Calm, warm, confident educator. One continuous read, conversational pace (~150 wpm). Let sentences run into each other; small natural breaths, no robotic gaps. Slight lift on 'Now', settle down on the key line.",
+ "spoken": [
+  [
+   "QRS",
+   "Q-R-S"
+  ],
+  [
+   "PR",
+   "P-R"
+  ],
+  [
+   "AV block",
+   "A-V block"
+  ]
+ ],
+ "lines": [
+  {
+   "id": "l1",
+   "cue": "pre",
+   "text": "This is a normal heartbeat.",
+   "gap_after": 0.25
+  },
+  {
+   "id": "l2",
+   "cue": "pre",
+   "text": "The SA node fires, the signal travels down through the AV node, and both ventricles squeeze together.",
+   "gap_after": 0.45
+  },
+  {
+   "id": "l3",
+   "cue": "onset",
+   "text": "Now, first-degree AV block.",
+   "gap_after": 0.35
+  },
+  {
+   "id": "l4",
+   "cue": "mech",
+   "text": "Every signal still gets through, but each one is held up longer, usually in the AV node.",
+   "gap_after": 0.35
+  },
+  {
+   "id": "l5",
+   "cue": "key",
+   "text": "The PR interval is longer than 200 milliseconds, the same on every beat.",
+   "gap_after": 0.45
+  },
+  {
+   "id": "l6",
+   "cue": "mech",
+   "text": "It can be normal in athletes, or come from drugs like beta-blockers.",
+   "gap_after": 0.4
+  },
+  {
+   "id": "l7",
+   "cue": "action",
+   "text": "It usually needs no treatment. Check the patient, review their meds, and keep watching.",
+   "gap_after": 0.5
+  },
+  {
+   "id": "l8",
+   "cue": "end",
+   "text": "Practice it on ACLSMED Sim. ACLSmed dot com.",
+   "gap_after": 1.2
+  }
+ ],
+ "review": "Clinical fact-check 2026-11-27 (fresh-context agent vs 2018 ACC/AHA/HRS bradycardia guideline, AHA 2025 Part 9 Adult ALS + Bradycardia algorithm, AHA/ACCF/HRS ECG standardization Part II) applied: 'the AV node holds each one a little longer' -> 'held up longer, usually in the AV node' (the delay can be below the node; PR >0.30 s with a narrow QRS, as on this strip, usually means AV-node delay); action line adds 'Check the patient' (treatment depends on symptoms). Mason 2007 is cited for terminology only (no PR threshold there); >200 ms is from the 2018 guideline. Awaiting RN sign-off.",
+ "sources": [
+  "Kusumoto FM, Schoenfeld MH, Barrett C, et al. 2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay. Circulation 2019;140:e382-e482. doi:10.1161/CIR.0000000000000628. Section 2.1 definitions (first-degree AV block = 1:1 AV conduction with PR >200 ms, 'more accurately defined as atrioventricular delay because no P waves are blocked'); Section 6.1 and Table 9 (each P conducted; causes incl. high-level athletic conditioning and beta blockers, verapamil, diltiazem, digoxin); Figure 3 footnote and Section 6.4.3 (PR >0.30 s with narrow QRS usually indicates AV-node delay); Section 6.4.1 recs 1-2 (no permanent pacing in asymptomatic first-degree AV block, COR 3: Harm, LOE C-LD); Section 6.4.4 rec 7 (pacing reasonable only for marked first-degree block with clearly attributable symptoms, COR 2a, LOE C-LD). https://www.ahajournals.org/doi/10.1161/CIR.0000000000000628",
+  "Wigginton JG, Agarwal S, Bartos JA, et al. Part 9: Adult Advanced Life Support: 2025 AHA Guidelines for CPR and ECC. Circulation 2025;152(16 suppl 2):S538-S577. doi:10.1161/CIR.0000000000001376. Section 19 'Initial Management of Bradycardia' (bradycardia can be normal in athletes; rec 1 evaluate and treat reversible causes incl. vagal tone and medications, COR 1, LOE C-EO; rec 2 atropine only with hemodynamic compromise, COR 2a, LOE B-NR). https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+  "AHA 2025 Adult Bradycardia With a Pulse Algorithm (Part 9 Figure 8): no cardiopulmonary compromise -> identify and treat underlying causes, 12-lead ECG, observe; causes incl. beta-blockers, calcium-channel blockers, digoxin (algorithm is for rates typically <50/min; used here only for 'observe / find the cause'). https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-Bradycardia-250514.pdf",
+  "Mason JW, Hancock EW, Gettes LS. Recommendations for the Standardization and Interpretation of the Electrocardiogram: Part II: Electrocardiography Diagnostic Statement List (AHA/ACCF/HRS). Circulation 2007;115:1325-1332. doi:10.1161/CIRCULATIONAHA.106.180201. Table 1 section H 'Atrioventricular conduction', statement 82 'Prolonged PR interval' (terminology; no numeric threshold). https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.106.180201",
+  "Strip: synthetic lead II from ECGSim preset 'avb1' (74/min, PR 0.32 s constant, every P conducted, QRS 0.09 s)."
+ ]
+}

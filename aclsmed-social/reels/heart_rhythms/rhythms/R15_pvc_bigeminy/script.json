@@ -1,0 +1,78 @@
+{
+ "id": "R15_pvc_bigeminy",
+ "n": 15,
+ "rhythm": "PVCs in ventricular bigeminy",
+ "voice": "Mikko (narration) v2",
+ "direction": "Calm, warm, confident educator. One continuous read, conversational pace (~150 wpm). Let sentences run into each other; small natural breaths, no robotic gaps. Slight lift on 'Now', settle down on the key line.",
+ "spoken": [
+  [
+   "QRS",
+   "Q-R-S"
+  ],
+  [
+   "PVCs",
+   "P-V-Cs"
+  ],
+  [
+   "bigeminy",
+   "bye-jemminy"
+  ]
+ ],
+ "lines": [
+  {
+   "id": "l1",
+   "cue": "pre",
+   "text": "This is a normal heartbeat.",
+   "gap_after": 0.25
+  },
+  {
+   "id": "l2",
+   "cue": "pre",
+   "text": "The SA node fires, the signal travels down through the AV node, and both ventricles squeeze together.",
+   "gap_after": 0.45
+  },
+  {
+   "id": "l3",
+   "cue": "onset",
+   "text": "Now, ventricular bigeminy.",
+   "gap_after": 0.35
+  },
+  {
+   "id": "l4",
+   "cue": "mech",
+   "text": "Every other beat fires early, from one spot in the ventricle.",
+   "gap_after": 0.35
+  },
+  {
+   "id": "l5",
+   "cue": "key",
+   "text": "It skips the normal pathway, so the QRS is wide, with no P wave before it.",
+   "gap_after": 0.45
+  },
+  {
+   "id": "l6",
+   "cue": "mech",
+   "text": "A pause usually follows each one. Causes include low potassium or magnesium, hypoxia, ischemia, and stimulants.",
+   "gap_after": 0.4
+  },
+  {
+   "id": "l7",
+   "cue": "action",
+   "text": "Assess the patient and look for a cause. Watch for runs of V-tach.",
+   "gap_after": 0.5
+  },
+  {
+   "id": "l8",
+   "cue": "end",
+   "text": "Practice it on ACLSMED Sim. ACLSmed dot com.",
+   "gap_after": 1.2
+  }
+ ],
+ "review": "Clinical fact-check 2026-11-27 (fresh-context agent vs AHA 2025 Part 9 Adult ALS + Tachyarrhythmia algorithm, 2017 AHA/ACC/HRS ventricular arrhythmia guideline): no line wrong. Applied: 'A pause follows each one' -> 'usually follows' (interpolated PVCs have none); 'treat the cause' -> 'look for a cause' (many PVCs are idiopathic). AHA 2025 Part 9 has no PVC/bigeminy recommendation, so the action rests on the 2017 VA guideline (no routine suppression; CAST harm). Hypoxia as a cause has only indirect guideline support. Mason 2007 could not be opened by the checker and is not cited. Awaiting RN sign-off.",
+ "sources": [
+  "Wigginton JG, Agarwal S, Bartos JA, et al. Part 9: Adult Advanced Life Support: 2025 AHA Guidelines for CPR and ECC. Circulation 2025;152(16 suppl 2):S538-S577. doi:10.1161/CIR.0000000000001376. Section 15 'Wide-Complex Tachycardia' synopsis (wide QRS = 0.12 s or more; 'conduction of ventricular origin' is one mechanism of a wide QRS); Figure 6 Adult Tachyarrhythmia With a Pulse Algorithm (wide QRS >=0.12 s; applies to rates typically >=150/min, so not to bigeminy). Part 9 contains no PVC or bigeminy recommendation. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+  "Al-Khatib SM et al. 2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death. Circulation 2018;138:e272-e391. doi:10.1161/CIR.0000000000000549. Section 2.1.1 (PVCs common; antiarrhythmic suppression has not reduced mortality and increased deaths post-MI in CAST); Table 5 (VT = 3 or more consecutive ventricular beats >100/min); Table 6 (stimulants incl. cocaine and amphetamines; electrolyte abnormalities); Section 4.1 (bigeminy can cause effective bradycardia and a pulse deficit); Section 5.1.5.1 (hypokalemia and hypomagnesemia associated with VA in acute MI); Section 6 rec 14 (prophylactic lidocaine or high-dose amiodarone in suspected AMI potentially harmful, COR 3: Harm, LOE B-R); Section 8 (avoid caffeine and sympathomimetics); Section 7.7.1 (hypoxia among extrinsic contributors). https://www.ahajournals.org/doi/10.1161/CIR.0000000000000549",
+  "Burns E, Buttner R. Premature Ventricular Complex (PVC). LITFL ECG Library (secondary): bigeminy = every other beat a PVC; usually followed by a full compensatory pause; unifocal vs multifocal; broad QRS >=120 ms with discordant ST/T; causes incl. hypokalaemia, hypomagnesaemia, sympathomimetics, caffeine, ischaemia. https://litfl.com/premature-ventricular-complex-pvc-ecg-library/",
+  "Strip: synthetic lead II from ECGSim preset 'pvc-bigeminy' (sinus 72/min, every other beat a unifocal right-ventricular PVC, QRS 0.165 s, no preceding P, full compensatory pause)."
+ ]
+}

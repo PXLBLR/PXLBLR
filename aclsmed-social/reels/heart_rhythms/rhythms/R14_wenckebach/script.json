@@ -1,0 +1,75 @@
+{
+ "id": "R14_wenckebach",
+ "n": 14,
+ "rhythm": "Second-degree AV block, Mobitz I (Wenckebach)",
+ "voice": "Mikko (narration) v2",
+ "direction": "Calm, warm, confident educator. One continuous read, conversational pace (~150 wpm). Let sentences run into each other; small natural breaths, no robotic gaps. Slight lift on 'Now', settle down on the key line.",
+ "spoken": [
+  [
+   "QRS",
+   "Q-R-S"
+  ],
+  [
+   "PR",
+   "P-R"
+  ]
+ ],
+ "lines": [
+  {
+   "id": "l1",
+   "cue": "pre",
+   "text": "This is a normal heartbeat.",
+   "gap_after": 0.25
+  },
+  {
+   "id": "l2",
+   "cue": "pre",
+   "text": "The SA node fires, the signal travels down through the AV node, and both ventricles squeeze together.",
+   "gap_after": 0.45
+  },
+  {
+   "id": "l3",
+   "cue": "onset",
+   "text": "Now, Wenckebach, or Mobitz type one.",
+   "gap_after": 0.35
+  },
+  {
+   "id": "l4",
+   "cue": "mech",
+   "text": "The AV node holds each signal longer than the last.",
+   "gap_after": 0.35
+  },
+  {
+   "id": "l5",
+   "cue": "key",
+   "text": "The PR gets longer and longer, until a P wave doesn't get through and a beat drops.",
+   "gap_after": 0.45
+  },
+  {
+   "id": "l6",
+   "cue": "mech",
+   "text": "Then it resets. It's usually in the AV node, and often benign.",
+   "gap_after": 0.4
+  },
+  {
+   "id": "l7",
+   "cue": "action",
+   "text": "If it's causing poor perfusion, give atropine. If that fails, pace, or start an epinephrine or dopamine drip.",
+   "gap_after": 0.5
+  },
+  {
+   "id": "l8",
+   "cue": "end",
+   "text": "Practice it on ACLSMED Sim. ACLSmed dot com.",
+   "gap_after": 1.2
+  }
+ ],
+ "review": "Clinical fact-check 2026-11-27 (fresh-context agent vs AHA 2025 Part 9 Adult ALS + Bradycardia algorithm, AHA/ACCF/HRS ECG standardization Part II, 2018 ACC/AHA/HRS bradycardia guideline): no line wrong. Applied: action line tied to the rhythm causing the poor perfusion ('If it's causing poor perfusion'), since this strip (~56/min) is above the algorithm's typical <50/min. 'Usually in the AV node' holds for a narrow QRS (Kusumoto Fig 3); 'often benign' = Kusumoto 6.4.1; atropine more likely to work at AV-nodal level (6.3.2). 'Then it resets' (shortest PR after the drop) is standard teaching, not stated verbatim in the sources. No doses. Awaiting RN sign-off. For length: l6 'The block is usually in the AV node' -> 'It's usually in the AV node'.",
+ "sources": [
+  "Wigginton JG, Agarwal S, Bartos JA, et al. Part 9: Adult Advanced Life Support: 2025 AHA Guidelines for CPR and ECC. Circulation 2025;152(16 suppl 2):S538-S577. doi:10.1161/CIR.0000000000001376. Section 19 'Initial Management of Bradycardia' (rec 1 evaluate and treat reversible causes, COR 1, LOE C-EO; rec 2 atropine for acute bradycardia with hemodynamic compromise, COR 2a, LOE B-NR; rec 3 transvenous pacing if refractory, COR 2a, LOE C-LD; rec 4 if unresponsive to atropine, IV adrenergic agonists (eg, epinephrine, dopamine) or transcutaneous pacing, COR 2b, LOE C-LD). https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+  "AHA 2025 Adult Bradycardia With a Pulse Algorithm (Part 9 Figure 8): typically <50/min if bradyarrhythmia; cardiopulmonary compromise = hypotension, acutely altered mental status, signs of shock, ischemic chest discomfort, acute heart failure; atropine, then if ineffective transcutaneous pacing and/or dopamine or epinephrine infusion; expert consultation, transvenous pacing; identify and treat causes (incl. beta-blockers, calcium-channel blockers, digoxin, ischemia, hypoxia, hyperkalemia). Dose not used in narration. https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-Bradycardia-250514.pdf (accessible version: https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Accessible/Algorithm-ACLS-Bradycardia-LngDscrp-250725-Ed.pdf)",
+  "Mason JW, Hancock EW, Gettes LS. Recommendations for the Standardization and Interpretation of the Electrocardiogram: Part II: Electrocardiography Diagnostic Statement List (AHA/ACCF/HRS). Circulation 2007;115:1325-1332. doi:10.1161/CIRCULATIONAHA.106.180201. Table 1 section H 'Atrioventricular conduction', statement 83 'Second-degree AV block, Mobitz type I (Wenckebach)'. https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.106.180201",
+  "Kusumoto FM, Schoenfeld MH, Barrett C, et al. 2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay. Circulation 2019;140:e382-e482. doi:10.1161/CIR.0000000000000628. Table 3 (Mobitz I: periodic single nonconducted P wave, inconstant PR intervals); Section 6.1 ('Mobitz I block occurs after gradual PR prolongation'); Figure 3 footnote (AV node more likely the site with Mobitz I and narrow QRS); Section 6.4.1 supportive text 2 (Mobitz I typically benign, does not progress suddenly to complete block; occasionally infranodal); Section 6.2 (often asymptomatic in healthy people); Section 6.3.2 (atropine more likely useful for AV-nodal-level block). https://www.ahajournals.org/doi/10.1161/CIR.0000000000000628",
+  "Strip: synthetic lead II from ECGSim preset 'wenckebach' (P 75/min, 4:3, PR 0.18 -> 0.27 -> 0.31 s then a non-conducted P; QRS 0.09 s; ventricular rate ~56)."
+ ]
+}

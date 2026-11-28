@@ -1,0 +1,360 @@
+{
+ "id": "R14_wenckebach",
+ "n": 14,
+ "mode": "full",
+ "duration": 41.58,
+ "onset": 8.7,
+ "key": 15.84,
+ "action": 26.97,
+ "end_card": 34.5,
+ "post_shift": 8.2,
+ "hr_pre": "75",
+ "hr_post": "56",
+ "lines": [
+  {
+   "id": "l1",
+   "text": "This is a normal heartbeat.",
+   "at": 0.76,
+   "end": 2.13
+  },
+  {
+   "id": "l2",
+   "text": "The SA node fires, the signal travels down through the AV node, and both ventricles squeeze together.",
+   "at": 2.55,
+   "end": 8.39
+  },
+  {
+   "id": "l3",
+   "text": "Now, Wenckebach, or Mobitz type one.",
+   "at": 8.95,
+   "end": 11.91
+  },
+  {
+   "id": "l4",
+   "text": "The AV node holds each signal longer than the last.",
+   "at": 12.36,
+   "end": 15.4
+  },
+  {
+   "id": "l5",
+   "text": "The PR gets longer and longer, until a P wave doesn't get through and a beat drops.",
+   "at": 15.84,
+   "end": 21.2
+  },
+  {
+   "id": "l6",
+   "text": "Then it resets. It's usually in the AV node, and often benign.",
+   "at": 21.96,
+   "end": 26.47
+  },
+  {
+   "id": "l7",
+   "text": "If it's causing poor perfusion, give atropine. If that fails, pace, or start an epinephrine or dopamine drip.",
+   "at": 26.97,
+   "end": 34.21
+  },
+  {
+   "id": "l8",
+   "text": "Practice it on ACLSMED Sim. ACLSmed dot com.",
+   "at": 34.8,
+   "end": 39.38
+  }
+ ],
+ "beats": [
+  {
+   "p": -4.975,
+   "q": -4.811,
+   "kind": "normal"
+  },
+  {
+   "p": -4.175,
+   "q": -4.011,
+   "kind": "normal"
+  },
+  {
+   "p": -3.395,
+   "q": -3.231,
+   "kind": "normal"
+  },
+  {
+   "p": -2.612,
+   "q": -2.447,
+   "kind": "normal"
+  },
+  {
+   "p": -1.815,
+   "q": -1.65,
+   "kind": "normal"
+  },
+  {
+   "p": -1.012,
+   "q": -0.848,
+   "kind": "normal"
+  },
+  {
+   "p": -0.191,
+   "q": -0.027,
+   "kind": "normal"
+  },
+  {
+   "p": 0.622,
+   "q": 0.786,
+   "kind": "normal"
+  },
+  {
+   "p": 1.418,
+   "q": 1.582,
+   "kind": "normal"
+  },
+  {
+   "p": 2.195,
+   "q": 2.359,
+   "kind": "normal"
+  },
+  {
+   "p": 2.974,
+   "q": 3.139,
+   "kind": "normal"
+  },
+  {
+   "p": 3.761,
+   "q": 3.925,
+   "kind": "normal"
+  },
+  {
+   "p": 4.581,
+   "q": 4.745,
+   "kind": "normal"
+  },
+  {
+   "p": 5.4,
+   "q": 5.564,
+   "kind": "normal"
+  },
+  {
+   "p": 6.218,
+   "q": 6.382,
+   "kind": "normal"
+  },
+  {
+   "p": 7.02,
+   "q": 7.184,
+   "kind": "normal"
+  },
+  {
+   "p": 7.799,
+   "q": 7.963,
+   "kind": "normal"
+  },
+  {
+   "p": 9.016,
+   "q": 9.286,
+   "kind": "normal"
+  },
+  {
+   "p": 9.816,
+   "q": 10.126,
+   "kind": "normal"
+  },
+  {
+   "p": 10.619,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 11.422,
+   "q": 11.602,
+   "kind": "normal"
+  },
+  {
+   "p": 12.217,
+   "q": 12.487,
+   "kind": "normal"
+  },
+  {
+   "p": 13.016,
+   "q": 13.326,
+   "kind": "normal"
+  },
+  {
+   "p": 13.814,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 14.614,
+   "q": 14.794,
+   "kind": "normal"
+  },
+  {
+   "p": 15.412,
+   "q": 15.682,
+   "kind": "normal"
+  },
+  {
+   "p": 16.212,
+   "q": 16.522,
+   "kind": "normal"
+  },
+  {
+   "p": 17.007,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 17.812,
+   "q": 17.992,
+   "kind": "normal"
+  },
+  {
+   "p": 18.61,
+   "q": 18.88,
+   "kind": "normal"
+  },
+  {
+   "p": 19.413,
+   "q": 19.723,
+   "kind": "normal"
+  },
+  {
+   "p": 20.218,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 21.018,
+   "q": 21.198,
+   "kind": "normal"
+  },
+  {
+   "p": 21.82,
+   "q": 22.09,
+   "kind": "normal"
+  },
+  {
+   "p": 22.624,
+   "q": 22.934,
+   "kind": "normal"
+  },
+  {
+   "p": 23.426,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 24.223,
+   "q": 24.403,
+   "kind": "normal"
+  },
+  {
+   "p": 25.02,
+   "q": 25.29,
+   "kind": "normal"
+  },
+  {
+   "p": 25.815,
+   "q": 26.125,
+   "kind": "normal"
+  },
+  {
+   "p": 26.613,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 27.419,
+   "q": 27.599,
+   "kind": "normal"
+  },
+  {
+   "p": 28.22,
+   "q": 28.49,
+   "kind": "normal"
+  },
+  {
+   "p": 29.019,
+   "q": 29.329,
+   "kind": "normal"
+  },
+  {
+   "p": 29.813,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 30.612,
+   "q": 30.792,
+   "kind": "normal"
+  },
+  {
+   "p": 31.416,
+   "q": 31.686,
+   "kind": "normal"
+  },
+  {
+   "p": 32.222,
+   "q": 32.532,
+   "kind": "normal"
+  },
+  {
+   "p": 33.019,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 33.824,
+   "q": 34.004,
+   "kind": "normal"
+  },
+  {
+   "p": 34.618,
+   "q": 34.888,
+   "kind": "normal"
+  },
+  {
+   "p": 35.419,
+   "q": 35.729,
+   "kind": "normal"
+  },
+  {
+   "p": 36.219,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 37.015,
+   "q": 37.195,
+   "kind": "normal"
+  },
+  {
+   "p": 37.814,
+   "q": 38.084,
+   "kind": "normal"
+  },
+  {
+   "p": 38.609,
+   "q": 38.919,
+   "kind": "normal"
+  },
+  {
+   "p": 39.404,
+   "q": null,
+   "kind": "blocked"
+  },
+  {
+   "p": 40.21,
+   "q": 40.39,
+   "kind": "normal"
+  },
+  {
+   "p": 41.015,
+   "q": 41.285,
+   "kind": "normal"
+  },
+  {
+   "p": 41.811,
+   "q": 42.121,
+   "kind": "normal"
+  }
+ ]
+}

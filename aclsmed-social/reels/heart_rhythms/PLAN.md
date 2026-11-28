@@ -20,6 +20,11 @@ Every reel goes through the clinical review gate (sources, independent audit, RN
 | 09 | Tue Nov 17 | 2nd-degree Mobitz II | Some atrial beats stop below the AV node | Pacing ready; unstable → pacing/epinephrine |
 | 10 | Wed Nov 18 | 3rd-degree block | Atria and ventricles fire on their own clocks; nothing crosses | Pacing; atropine may not work |
 | 11 | (not scheduled) | Sinus bradycardia | Normal sinus conduction, just slow (~42/min) | Only if perfusion is poor: atropine, then pacing or epinephrine/dopamine drip |
+| 12 | Sun Nov 29 (9 PM ET) | Junctional rhythm | SA node silent; a pulse rings out from the AV junction, normal tree below, atria lit backwards (retrograde P) | If perfusion is poor: atropine, then pacing or epinephrine/dopamine drip; find the cause |
+| 13 | Mon Nov 30 (9 PM ET) | 1st-degree AV block | Normal sinus conduction; AV node held on every beat (arc fills while it holds) | Usually none: check the patient, review meds, observe |
+| 14 | Tue Dec 1 (9 PM ET) | 2nd-degree Mobitz I (Wenckebach) | AV-node hold arc grows beat by beat, then a red X at the node, then it resets | If it causes poor perfusion: atropine, then pacing or epinephrine/dopamine drip |
+| 15 | Wed Dec 2 (9 PM ET) | PVCs / ventricular bigeminy | Every other beat: a ring spreading from one RV spot outside the conduction tree; the sinus P after it stops at the node | Assess, look for a cause, watch for runs of VT |
+| 16 | Thu Dec 3 (9 PM ET) | WPW pattern (pre-excitation) | Normal conduction PLUS a glowing accessory-pathway line beside the AV node; ring spreads from its ventricular end before the tree fires | Pre-excited AF: avoid AV nodal blockers incl. adenosine/amiodarone; cardiovert if unstable; expert help |
 
 Valves: open question to the owner — show valve opening/closing per beat (and failing to move in VF/PEA), or only the
 affected conduction/region?
@@ -40,7 +45,7 @@ AHA/ACCF/HRS ECG standardization (no identifiable P, QRS or T in VF). Strip is s
 
 Mockup render: `out/heart_vfib_mockup.mp4` (SFX only: the app's QRS beep on sinus beats, V-fib alarm; voice added on the Mac).
 
-## 11 Sinus bradycardia (built 2026-11-27, awaiting RN sign-off; not scheduled)
+## 11 Sinus bradycardia (built 2026-11-27, RN-approved 2026-11-27, scheduled; not scheduled)
 Heart: the normal sinus conduction animation (`heart: "sinus"`, the same mode as every reel's normal beat) at 42/min;
 existing heart.png, no new anatomy. Strip: ECGSim `sinus-brady` (42/min, PR 0.16 s, QRS 0.09 s).
 Sources to cite (sinus bradycardia): AHA 2025 Part 9 Adult ALS, "Initial Management of Bradycardia" (treat reversible
@@ -51,3 +56,19 @@ causes incl. ischemia, beta blockers, hypoxia; atropine 1 mg IV, repeat every 3-
 AHA/ACCF/HRS ECG standardization, Part II diagnostic statement list (Circulation 2007;115:1325) for "sinus bradycardia";
 2018 ACC/AHA/HRS bradycardia guideline (<50/min research cut-off; the reel uses the classic <60 definition). Full
 citations with URLs in `rhythms/R11_sinus_brady/script.json` ("sources"). Strip is synthetic.
+
+## 12-16 (built 2026-11-27, RN-approved 2026-11-27, scheduled; not scheduled)
+Planned air dates, all 9:00 PM ET: R12 Sun Nov 29, R13 Mon Nov 30, R14 Tue Dec 1, R15 Wed Dec 2, R16 Thu Dec 3.
+Heart: every reel reuses `public/heart.png`; no new anatomy. New overlay modes in `src/HeartRhythm.tsx` (same glowing
+sparks, rings and lines as 01-11): `junctional` (no SA spark; expanding ring from the AV node before each QRS; retrograde
+atrial spark AV -> SA after the QRS), `avb1` / `wenckebach` (an arc around the AV node fills while the node holds the
+signal, full circle = 0.25 s; Wenckebach's blocked P fills it, then a red X AT the node), `pvc` (ventricular beats ring out
+from one RV spot, `PVC_ORIGIN`; the sinus P after a PVC dies at the node without an X), `wpw` (**new overlay: an accessory
+pathway drawn as a glowing conduction line, `ACC`, from the low right atrium across the AV ring beside the AV node into
+the ventricle; the spark runs down it and a pre-excitation ring spreads from its lower end before the normal tree fires.
+Owner to judge this line.**).
+Strips (ECGSim): R12 `junctional-retro` with P amplitude x1.9 (48/min, narrow QRS, inverted retrograde P at the QRS end);
+R13 `avb1` (PR 0.32 s); R14 `wenckebach` (4:3, PR 0.18 -> 0.27 -> 0.31 s, then a dropped QRS); R15 `pvc-bigeminy` (sinus
+72 + RV PVCs, QRS 0.165 s, compensatory pause); R16 `wpw-b` (PR 0.09 s, delta wave, QRS ~0.145 s).
+Sources: full citations with URLs in each `rhythms/<id>/script.json` ("sources"); fact-check changes in "review".
+Strips are synthetic.

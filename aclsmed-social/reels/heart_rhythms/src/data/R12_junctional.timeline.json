@@ -1,0 +1,285 @@
+{
+ "id": "R12_junctional",
+ "n": 12,
+ "mode": "full",
+ "duration": 41.1,
+ "onset": 8.68,
+ "key": 17.18,
+ "action": 25.37,
+ "end_card": 34.02,
+ "post_shift": 8.18,
+ "hr_pre": "75",
+ "hr_post": "48",
+ "lines": [
+  {
+   "id": "l1",
+   "text": "This is a normal heartbeat.",
+   "at": 0.76,
+   "end": 2.12
+  },
+  {
+   "id": "l2",
+   "text": "The SA node fires, the signal travels down through the AV node, and both ventricles squeeze together.",
+   "at": 2.59,
+   "end": 8.39
+  },
+  {
+   "id": "l3",
+   "text": "Now, junctional rhythm.",
+   "at": 8.93,
+   "end": 10.45
+  },
+  {
+   "id": "l4",
+   "text": "The SA node slows or stops, and the AV junction takes over.",
+   "at": 10.89,
+   "end": 14.6
+  },
+  {
+   "id": "l5",
+   "text": "The QRS stays narrow. The P wave is missing, or inverted, right before or after it.",
+   "at": 15.04,
+   "end": 21.04
+  },
+  {
+   "id": "l6",
+   "text": "It's a backup rhythm, usually 40 to 60 a minute.",
+   "at": 21.66,
+   "end": 24.87
+  },
+  {
+   "id": "l7",
+   "text": "If perfusion is poor, give atropine and look for the cause. If it fails, pace, or start an epinephrine or dopamine drip.",
+   "at": 25.37,
+   "end": 33.73
+  },
+  {
+   "id": "l8",
+   "text": "Practice it on ACLSMED Sim. ACLSmed dot com.",
+   "at": 34.32,
+   "end": 38.9
+  }
+ ],
+ "beats": [
+  {
+   "p": -4.975,
+   "q": -4.811,
+   "kind": "normal"
+  },
+  {
+   "p": -4.175,
+   "q": -4.011,
+   "kind": "normal"
+  },
+  {
+   "p": -3.395,
+   "q": -3.231,
+   "kind": "normal"
+  },
+  {
+   "p": -2.612,
+   "q": -2.447,
+   "kind": "normal"
+  },
+  {
+   "p": -1.815,
+   "q": -1.65,
+   "kind": "normal"
+  },
+  {
+   "p": -1.012,
+   "q": -0.848,
+   "kind": "normal"
+  },
+  {
+   "p": -0.191,
+   "q": -0.027,
+   "kind": "normal"
+  },
+  {
+   "p": 0.622,
+   "q": 0.786,
+   "kind": "normal"
+  },
+  {
+   "p": 1.418,
+   "q": 1.582,
+   "kind": "normal"
+  },
+  {
+   "p": 2.195,
+   "q": 2.359,
+   "kind": "normal"
+  },
+  {
+   "p": 2.974,
+   "q": 3.139,
+   "kind": "normal"
+  },
+  {
+   "p": 3.761,
+   "q": 3.925,
+   "kind": "normal"
+  },
+  {
+   "p": 4.581,
+   "q": 4.745,
+   "kind": "normal"
+  },
+  {
+   "p": 5.4,
+   "q": 5.564,
+   "kind": "normal"
+  },
+  {
+   "p": 6.218,
+   "q": 6.382,
+   "kind": "normal"
+  },
+  {
+   "p": 7.02,
+   "q": 7.184,
+   "kind": "normal"
+  },
+  {
+   "p": 7.799,
+   "q": 7.963,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 9.451,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 10.7,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 11.956,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 13.213,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 14.451,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 15.7,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 16.947,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 18.197,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 19.442,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 20.693,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 21.933,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 23.192,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 24.438,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 25.694,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 26.954,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 28.204,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 29.459,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 30.715,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 31.969,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 33.214,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 34.458,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 35.698,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 36.944,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 38.206,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 39.458,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 40.705,
+   "kind": "normal"
+  },
+  {
+   "p": null,
+   "q": 41.944,
+   "kind": "normal"
+  }
+ ]
+}

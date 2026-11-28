@@ -61,7 +61,8 @@ def check(rid):
         for c in C.canon_text(ln["text"]):
             stok.append(c); sline.append(ln)
     merges = [(["acls", "med"], "aclsmed"), (["v", "fib"], "vfib"), (["v", "tach"], "vtach"), (["a", "fib"], "afib"),
-              (["tor", "sades"], "torsades"), (["tor", "saz"], "torsades"), (["cardio", "version"], "cardioversion"), (["s", "v", "t"], "svt"), (["p", "e", "a"], "pea")]
+              (["tor", "sades"], "torsades"), (["tor", "saz"], "torsades"), (["cardio", "version"], "cardioversion"), (["s", "v", "t"], "svt"), (["p", "e", "a"], "pea"),
+              (["by", "gemini"], "bigeminy"), (["bi", "gemini"], "bigeminy")]
     mt, mi, k = [], [], 0
     while k < len(ht):
         for p, r in merges:

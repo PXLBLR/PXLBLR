@@ -1,0 +1,73 @@
+{
+ "take": 0,
+ "sent": "This is a normal heartbeat. [pause 0.3] The S-A node fires, the signal travels down through the A-V node, and both ventricles squeeze together. [pause 0.45] Now, ventricular bye-jemminy. [pause 0.35] Every other beat fires early, from one spot in the ventricle. [pause 0.35] It skips the normal pathway, so the Q-R-S is wide, with no P wave before it. [pause 0.45] A pause usually follows each one. [pause 0.35] Causes include low potassium or magnesium, hypoxia, ischemia, and stimulants. [pause 0.4] Assess the patient and look for a cause. [pause 0.35] Watch for runs of Vee-tack. [pause 0.5] Practice it on A-C-L-S med Sim. [pause 0.35] A-C-L-S med dot com. [pause 1.2]",
+ "chunks": [
+  {
+   "i": 0,
+   "text": "This is a normal heartbeat.",
+   "dur": 1.49,
+   "gap": 0.3
+  },
+  {
+   "i": 1,
+   "text": "The S-A node fires, the signal travels down through the A-V node, and both ventricles squeeze together.",
+   "dur": 5.94,
+   "gap": 0.45
+  },
+  {
+   "i": 2,
+   "text": "Now, ventricular bye-jemminy.",
+   "dur": 1.61,
+   "gap": 0.35
+  },
+  {
+   "i": 3,
+   "text": "Every other beat fires early, from one spot in the ventricle.",
+   "dur": 3.67,
+   "gap": 0.35
+  },
+  {
+   "i": 4,
+   "text": "It skips the normal pathway, so the Q-R-S is wide, with no P wave before it.",
+   "dur": 5.51,
+   "gap": 0.45
+  },
+  {
+   "i": 5,
+   "text": "A pause usually follows each one.",
+   "dur": 2.16,
+   "gap": 0.35
+  },
+  {
+   "i": 6,
+   "text": "Causes include low potassium or magnesium, hypoxia, ischemia, and stimulants.",
+   "dur": 5.08,
+   "gap": 0.4
+  },
+  {
+   "i": 7,
+   "text": "Assess the patient and look for a cause.",
+   "dur": 2.24,
+   "gap": 0.35
+  },
+  {
+   "i": 8,
+   "text": "Watch for runs of Vee-tack.",
+   "dur": 1.69,
+   "gap": 0.5,
+   "spliced_take": 1
+  },
+  {
+   "i": 9,
+   "text": "Practice it on A-C-L-S med Sim.",
+   "dur": 2.06,
+   "gap": 0.35
+  },
+  {
+   "i": 10,
+   "text": "A-C-L-S med dot com.",
+   "dur": 2.26,
+   "gap": 1.2
+  }
+ ]
+}

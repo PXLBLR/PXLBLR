@@ -1,0 +1,78 @@
+{
+ "id": "R12_junctional",
+ "n": 12,
+ "rhythm": "Junctional rhythm",
+ "voice": "Mikko (narration) v2",
+ "direction": "Calm, warm, confident educator. One continuous read, conversational pace (~150 wpm). Let sentences run into each other; small natural breaths, no robotic gaps. Slight lift on 'Now', settle down on the key line.",
+ "spoken": [
+  [
+   "QRS",
+   "Q-R-S"
+  ],
+  [
+   "AV junction",
+   "A-V junction"
+  ]
+ ],
+ "lines": [
+  {
+   "id": "l1",
+   "cue": "pre",
+   "text": "This is a normal heartbeat.",
+   "gap_after": 0.25
+  },
+  {
+   "id": "l2",
+   "cue": "pre",
+   "text": "The SA node fires, the signal travels down through the AV node, and both ventricles squeeze together.",
+   "gap_after": 0.45
+  },
+  {
+   "id": "l3",
+   "cue": "onset",
+   "text": "Now, junctional rhythm.",
+   "gap_after": 0.35
+  },
+  {
+   "id": "l4",
+   "cue": "mech",
+   "text": "The SA node slows or stops, and the AV junction takes over.",
+   "gap_after": 0.35
+  },
+  {
+   "id": "l5",
+   "cue": "key",
+   "text": "The QRS stays narrow. The P wave is missing, or inverted, right before or after it.",
+   "key_sentence": -1,
+   "gap_after": 0.45
+  },
+  {
+   "id": "l6",
+   "cue": "mech",
+   "text": "It's a backup rhythm, usually 40 to 60 a minute.",
+   "gap_after": 0.4
+  },
+  {
+   "id": "l7",
+   "cue": "action",
+   "text": "If perfusion is poor, give atropine and look for the cause. If it fails, pace, or start an epinephrine or dopamine drip.",
+   "gap_after": 0.5
+  },
+  {
+   "id": "l8",
+   "cue": "end",
+   "text": "Practice it on ACLSMED Sim. ACLSmed dot com.",
+   "gap_after": 1.2
+  }
+ ],
+ "review": "Clinical fact-check 2026-11-27 (fresh-context agent vs AHA 2025 Part 9 Adult ALS + 2025 Adult Bradycardia algorithm, AHA/ACCF/HRS ECG standardization Part II, 2018 ACC/AHA/HRS bradycardia guideline) applied: 'The SA node goes quiet' -> 'slows or stops' (sinus arrest is only one cause; tag changed to match); action line adds 'look for the cause' (rec 1, COR 1; drugs such as beta-blockers, calcium-channel blockers and digoxin are typical causes). The 40-60/min rate and P-wave position rest on secondary ECG references (no AHA/ACC/HRS document states them numerically). No doses in the narration. Awaiting RN sign-off.",
+ "sources": [
+  "Wigginton JG, Agarwal S, Bartos JA, et al. Part 9: Adult Advanced Life Support: 2025 AHA Guidelines for CPR and ECC. Circulation 2025;152(16 suppl 2):S538-S577. doi:10.1161/CIR.0000000000001376. Section 19 'Initial Management of Bradycardia' (rec 1 evaluate and treat reversible causes, COR 1, LOE C-EO; rec 2 atropine for acute bradycardia with hemodynamic compromise, COR 2a, LOE B-NR; rec 3 transvenous pacing if refractory, COR 2a, LOE C-LD; rec 4 if unresponsive to atropine, IV adrenergic agonists (eg, epinephrine, dopamine) or transcutaneous pacing, COR 2b, LOE C-LD). https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+  "AHA 2025 Adult Bradycardia With a Pulse Algorithm (Part 9 Figure 8): typically <50/min if bradyarrhythmia; cardiopulmonary compromise = hypotension, acutely altered mental status, signs of shock, ischemic chest discomfort, acute heart failure; atropine, then if ineffective transcutaneous pacing and/or dopamine or epinephrine infusion; expert consultation, transvenous pacing; identify and treat causes (incl. beta-blockers, calcium-channel blockers, digoxin, ischemia, hypoxia, hyperkalemia). Dose not used in narration. https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-Bradycardia-250514.pdf (accessible version: https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Accessible/Algorithm-ACLS-Bradycardia-LngDscrp-250725-Ed.pdf)",
+  "Mason JW, Hancock EW, Gettes LS. Recommendations for the Standardization and Interpretation of the Electrocardiogram: Part II: Electrocardiography Diagnostic Statement List (AHA/ACCF/HRS). Circulation 2007;115:1325-1332. doi:10.1161/CIRCULATIONAHA.106.180201. Table 1 primary statements 37 junctional escape complex(es), 38 junctional rhythm, 39 accelerated junctional rhythm, 32 retrograde atrial activation (terminology). https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.106.180201",
+  "Kusumoto FM, Schoenfeld MH, Barrett C, et al. 2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay. Circulation 2019;140:e382-e482. doi:10.1161/CIR.0000000000000628. Section 3.1 (junctional rhythm as a subsidiary pacemaker in sinus node dysfunction); Section 6.1 (AV-nodal-level block has a faster, more reliable junctional escape). https://www.ahajournals.org/doi/10.1161/CIR.0000000000000628",
+  "Burns E, Buttner R. Junctional Escape Rhythm. LITFL ECG Library (secondary): junctional escape 40-60/min (accelerated 60-100, junctional tachycardia >100); narrow QRS; causes incl. sinus arrest, SA exit block, AV block, beta-blocker/CCB/digoxin toxicity. https://litfl.com/junctional-escape-rhythm-ecg-library/",
+  "Lome S. Junctional Rhythms ECG Review. Healio Learn the Heart (secondary): P wave hidden in the QRS or just before/after it, inverted in lead II. https://www.healio.com/cardiology/learn-the-heart/ecg-review/ecg-topic-reviews-and-criteria/junctional-rhythms-review",
+  "Strip: synthetic lead II from ECGSim preset 'junctional-retro' with P amplitude x1.9 so the retrograde P shows (48/min, QRS 0.09 s, no P before the QRS, inverted retrograde P at the QRS end)."
+ ]
+}

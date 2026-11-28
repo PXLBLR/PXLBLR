@@ -695,5 +695,293 @@
    ]
   },
   "beeps_post": true
+ },
+ "R12_junctional": {
+  "out": "heart_junctional.mp4",
+  "title": "JUNCTIONAL RHYTHM",
+  "badge": "JUNCTIONAL",
+  "arrest": false,
+  "hr": "auto",
+  "pre": {
+   "preset": "nsr",
+   "set": {
+    "rate": 75
+   }
+  },
+  "post": {
+   "preset": "junctional-retro",
+   "set": {
+    "morphology": {
+     "pAmp": 1.9
+    }
+   }
+  },
+  "heart": "junctional",
+  "tags": [
+   {
+    "text": "SA NODE SLOWS OR STOPS",
+    "x": 330,
+    "y": 500,
+    "red": false,
+    "from": "l4+0.4",
+    "to": "end-0.3"
+   },
+   {
+    "text": "AV JUNCTION FIRES",
+    "x": 470,
+    "y": 980,
+    "red": false,
+    "from": "l4+1.4",
+    "to": "end-0.3"
+   }
+  ],
+  "key_tag": {
+   "text": "P MISSING OR INVERTED",
+   "red": false
+  },
+  "sfx": {
+   "onset": [
+    [
+     "whoosh",
+     0,
+     0.45
+    ]
+   ],
+   "key": [
+    [
+     "pop",
+     0,
+     0.25
+    ]
+   ],
+   "action": [
+    [
+     "pop",
+     0,
+     0.25
+    ]
+   ]
+  },
+  "beeps_post": true
+ },
+ "R13_first_degree": {
+  "out": "heart_first_degree.mp4",
+  "title": "1ST-DEGREE AV BLOCK",
+  "badge": "1° AV BLOCK",
+  "arrest": false,
+  "hr": "auto",
+  "pre": {
+   "preset": "nsr",
+   "set": {
+    "rate": 75
+   }
+  },
+  "post": {
+   "preset": "avb1"
+  },
+  "heart": "avb1",
+  "tags": [
+   {
+    "text": "HELD AT THE AV NODE",
+    "x": 470,
+    "y": 980,
+    "red": false,
+    "from": "l4+0.4",
+    "to": "end-0.3"
+   }
+  ],
+  "key_tag": {
+   "text": "PR > 0.20 S",
+   "red": false
+  },
+  "sfx": {
+   "onset": [
+    [
+     "whoosh",
+     0,
+     0.45
+    ]
+   ],
+   "key": [
+    [
+     "pop",
+     0,
+     0.25
+    ]
+   ],
+   "action": [
+    [
+     "pop",
+     0,
+     0.25
+    ]
+   ]
+  },
+  "beeps_post": true
+ },
+ "R14_wenckebach": {
+  "out": "heart_wenckebach.mp4",
+  "title": "2ND-DEGREE AV BLOCK · MOBITZ I",
+  "badge": "WENCKEBACH",
+  "arrest": false,
+  "hr": "auto",
+  "pre": {
+   "preset": "nsr",
+   "set": {
+    "rate": 75
+   }
+  },
+  "post": {
+   "preset": "wenckebach"
+  },
+  "heart": "wenckebach",
+  "tags": [
+   {
+    "text": "HOLD GROWS EACH BEAT",
+    "x": 470,
+    "y": 980,
+    "red": false,
+    "from": "l4+0.4",
+    "to": "end-0.3"
+   }
+  ],
+  "key_tag": {
+   "text": "LONGER, LONGER, DROP",
+   "red": false
+  },
+  "sfx": {
+   "onset": [
+    [
+     "whoosh",
+     0,
+     0.45
+    ]
+   ],
+   "key": [
+    [
+     "pop",
+     0,
+     0.25
+    ]
+   ],
+   "action": [
+    [
+     "pop",
+     0,
+     0.25
+    ]
+   ]
+  },
+  "beeps_post": true
+ },
+ "R15_pvc_bigeminy": {
+  "out": "heart_pvc_bigeminy.mp4",
+  "title": "PVCs · VENTRICULAR BIGEMINY",
+  "badge": "BIGEMINY",
+  "arrest": false,
+  "hr": "auto",
+  "pre": {
+   "preset": "nsr",
+   "set": {
+    "rate": 75
+   }
+  },
+  "post": {
+   "preset": "pvc-bigeminy"
+  },
+  "heart": "pvc",
+  "tags": [
+   {
+    "text": "EARLY BEAT FROM HERE",
+    "x": 520,
+    "y": 1370,
+    "red": false,
+    "from": "l4+0.4",
+    "to": "end-0.3"
+   }
+  ],
+  "key_tag": {
+   "text": "WIDE QRS · NO P WAVE",
+   "red": false
+  },
+  "sfx": {
+   "onset": [
+    [
+     "whoosh",
+     0,
+     0.45
+    ]
+   ],
+   "key": [
+    [
+     "pop",
+     0,
+     0.25
+    ]
+   ],
+   "action": [
+    [
+     "pop",
+     0,
+     0.25
+    ]
+   ]
+  },
+  "beeps_post": true
+ },
+ "R16_wpw": {
+  "out": "heart_wpw.mp4",
+  "title": "WPW PATTERN · PRE-EXCITATION",
+  "badge": "WPW",
+  "arrest": false,
+  "hr": "auto",
+  "pre": {
+   "preset": "nsr",
+   "set": {
+    "rate": 75
+   }
+  },
+  "post": {
+   "preset": "wpw-b"
+  },
+  "heart": "wpw",
+  "tags": [
+   {
+    "text": "ACCESSORY PATHWAY",
+    "x": 230,
+    "y": 1200,
+    "red": false,
+    "from": "l4+0.4",
+    "to": "end-0.3"
+   }
+  ],
+  "key_tag": {
+   "text": "SHORT PR · DELTA WAVE",
+   "red": false
+  },
+  "sfx": {
+   "onset": [
+    [
+     "whoosh",
+     0,
+     0.45
+    ]
+   ],
+   "key": [
+    [
+     "pop",
+     0,
+     0.25
+    ]
+   ],
+   "action": [
+    [
+     "pop",
+     0,
+     0.25
+    ]
+   ]
+  },
+  "beeps_post": true
  }
 }

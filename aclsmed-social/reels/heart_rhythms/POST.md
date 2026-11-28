@@ -20,7 +20,12 @@ all 10 listed as Scheduled in Studio). Upload copies under 10 MB (5 re-encoded H
 | 09 | Mobitz II | Nov 17 12:00 PM ET | scheduled | https://youtube.com/shorts/DRjlZK9hxs8 |
 | 10 | Third-degree block | Nov 18 12:00 PM ET | scheduled | https://youtube.com/shorts/TguiqLK2ts0 |
 | 11 | Sinus bradycardia | Nov 28 9:00 PM ET | scheduled (RN sign-off 2026-11-27) | https://youtube.com/shorts/g45IJEhiPqE |
-Files: `~/Downloads/ACLSMED heart rhythms review/NN-<slug>.mp4` (cover = the `2-rhythm-start` still).
+| 12 | Junctional rhythm | Sun Nov 29 9:00 PM ET | scheduled (RN sign-off 2026-11-27) | https://youtube.com/shorts/U0-WAIjd9Vc |
+| 13 | First-degree AV block | Mon Nov 30 9:00 PM ET | scheduled (RN sign-off 2026-11-27) | https://youtube.com/shorts/xxL1MkNiy_0 |
+| 14 | Wenckebach (Mobitz I) | Tue Dec 1 9:00 PM ET | scheduled (RN sign-off 2026-11-27) | https://youtube.com/shorts/JOVS5LkTtHk |
+| 15 | Ventricular bigeminy | Wed Dec 2 9:00 PM ET | scheduled (RN sign-off 2026-11-27) | https://youtube.com/shorts/XWVkaPx6eig |
+| 16 | WPW pattern | Thu Dec 3 9:00 PM ET | scheduled (RN sign-off 2026-11-27) | https://youtube.com/shorts/2rtF5cMVB90 |
+Files: `~/Downloads/ACLSMED heart rhythms review/NN-<slug>.mp4` (cover = the `2-rhythm-start` still); 12-16 in `~/Downloads/REELS/aclsmed-heart-rhythms-R12-16/`.
 
 ## 01 · V-fib · Mon Nov 9
 
@@ -322,7 +327,7 @@ Rhythm 10 of 10 in the ACLSMED heart rhythms series. Practice it on ACLSMED Sim,
 Educational only, not diagnostic and not a substitute for certified ACLS training. Synthetic tracing.
 ```
 
-## 11 · sinus bradycardia · not scheduled (built 2026-11-27, awaiting RN sign-off)
+## 11 · sinus bradycardia · not scheduled (built 2026-11-27, RN-approved 2026-11-27, scheduled)
 
 **Instagram caption**
 ```
@@ -348,6 +353,156 @@ In sinus bradycardia the SA node fires under 60 a minute, but every beat follows
 Rhythm 11 in the ACLSMED heart rhythms series. Practice it on ACLSMED Sim, on the App Store and Google Play. More at aclsmed.com
 
 #ACLS #Bradycardia #Shorts
+
+Educational only, not diagnostic and not a substitute for certified ACLS training. Synthetic tracing.
+```
+
+## 12 · junctional rhythm · Sun Nov 29 9:00 PM ET (planned; built 2026-11-27, RN-approved 2026-11-27, scheduled)
+
+**Instagram caption**
+```
+Junctional rhythm: the AV junction takes over. 🫀
+
+When the SA node slows or stops, the AV junction becomes the backup pacemaker, usually at 40 to 60 a minute. The QRS stays narrow, and the P wave is missing or inverted right before or after it. If perfusion is poor, give atropine and look for the cause; if that fails, pacing or an epinephrine or dopamine drip.
+
+Rhythm 12 in our heart rhythms series. Practice it on ACLSMED Sim.
+
+Comment SIM and we'll DM you the link.
+
+#ACLS #JunctionalRhythm #NurseEducator #CriticalCareNursing #Paramedic
+
+Educational only, not diagnostic and not a substitute for certified ACLS training. Synthetic tracing.
+```
+
+**YouTube title:** Junctional rhythm: when the AV junction takes over | Heart Rhythms 12 #Shorts
+
+**YouTube description**
+```
+In junctional rhythm the SA node slows or stops and the AV junction paces the heart, usually 40 to 60 a minute: narrow QRS, P wave missing or inverted next to it. If perfusion is poor: atropine and find the cause, then pacing or an epinephrine or dopamine drip.
+
+Rhythm 12 in the ACLSMED heart rhythms series. Practice it on ACLSMED Sim, on the App Store and Google Play. More at aclsmed.com
+
+#ACLS #JunctionalRhythm #Shorts
+
+Educational only, not diagnostic and not a substitute for certified ACLS training. Synthetic tracing.
+```
+
+## 13 · first-degree AV block · Mon Nov 30 9:00 PM ET (planned; built 2026-11-27, RN-approved 2026-11-27, scheduled)
+
+**Instagram caption**
+```
+First-degree AV block: every beat gets through, just late. 🫀
+
+Each signal is held up longer than normal, usually in the AV node, so the PR interval is longer than 200 milliseconds (0.20 s) and the same on every beat. It can be normal in athletes or come from drugs like beta-blockers. It usually needs no treatment: check the patient, review their meds, and keep watching.
+
+Rhythm 13 in our heart rhythms series. Practice it on ACLSMED Sim.
+
+Comment SIM and we'll DM you the link.
+
+#ACLS #HeartBlock #NurseEducator #CriticalCareNursing #Paramedic
+
+Educational only, not diagnostic and not a substitute for certified ACLS training. Synthetic tracing.
+```
+
+**YouTube title:** First-degree AV block: the long PR | Heart Rhythms 13 #Shorts
+
+**YouTube description**
+```
+In first-degree AV block every P wave still conducts, but the PR interval is longer than 0.20 s and the same every beat, usually from a delay in the AV node. Often normal in athletes or from drugs like beta-blockers. It usually needs no treatment: check the patient, review meds, keep monitoring.
+
+Rhythm 13 in the ACLSMED heart rhythms series. Practice it on ACLSMED Sim, on the App Store and Google Play. More at aclsmed.com
+
+#ACLS #HeartBlock #Shorts
+
+Educational only, not diagnostic and not a substitute for certified ACLS training. Synthetic tracing.
+```
+
+## 14 · Wenckebach (Mobitz I) · Tue Dec 1 9:00 PM ET (planned; built 2026-11-27, RN-approved 2026-11-27, scheduled)
+
+**Instagram caption**
+```
+Wenckebach: longer, longer, drop. 🫀
+
+In second-degree AV block Mobitz I, the AV node holds each signal a little longer than the last, so the PR keeps lengthening until one P wave doesn't get through and a beat drops. Then it resets. It's usually in the AV node and often benign. If it's causing poor perfusion, give atropine; if that fails, pacing or an epinephrine or dopamine drip.
+
+Rhythm 14 in our heart rhythms series. Practice it on ACLSMED Sim.
+
+Comment SIM and we'll DM you the link.
+
+#ACLS #Wenckebach #NurseEducator #CriticalCareNursing #Paramedic
+
+Educational only, not diagnostic and not a substitute for certified ACLS training. Synthetic tracing.
+```
+
+**YouTube title:** Wenckebach (Mobitz I): longer, longer, drop | Heart Rhythms 14 #Shorts
+
+**YouTube description**
+```
+In Mobitz I (Wenckebach) the PR gets longer beat by beat until a P wave is not conducted and a QRS drops, then the cycle resets. Usually at the AV node and often benign. If it causes poor perfusion: atropine, then pacing or an epinephrine or dopamine drip.
+
+Rhythm 14 in the ACLSMED heart rhythms series. Practice it on ACLSMED Sim, on the App Store and Google Play. More at aclsmed.com
+
+#ACLS #Wenckebach #Shorts
+
+Educational only, not diagnostic and not a substitute for certified ACLS training. Synthetic tracing.
+```
+
+## 15 · ventricular bigeminy · Wed Dec 2 9:00 PM ET (planned; built 2026-11-27, RN-approved 2026-11-27, scheduled)
+
+**Instagram caption**
+```
+Ventricular bigeminy: every other beat is a PVC. 🫀
+
+Every other beat fires early from one spot in the ventricle. It skips the normal conduction pathway, so the QRS is wide with no P wave before it, and a pause usually follows. Causes include low potassium or magnesium, hypoxia, ischemia and stimulants. Assess the patient, look for a cause, and watch for runs of V-tach.
+
+Rhythm 15 in our heart rhythms series. Practice it on ACLSMED Sim.
+
+Comment SIM and we'll DM you the link.
+
+#ACLS #PVC #NurseEducator #CriticalCareNursing #Paramedic
+
+Educational only, not diagnostic and not a substitute for certified ACLS training. Synthetic tracing.
+```
+
+**YouTube title:** PVCs in bigeminy: every other beat | Heart Rhythms 15 #Shorts
+
+**YouTube description**
+```
+In ventricular bigeminy every other beat is a PVC: early, wide, no P wave before it, usually followed by a pause. Look for causes like low potassium or magnesium, hypoxia, ischemia or stimulants, assess the patient, and watch for runs of V-tach.
+
+Rhythm 15 in the ACLSMED heart rhythms series. Practice it on ACLSMED Sim, on the App Store and Google Play. More at aclsmed.com
+
+#ACLS #PVC #Shorts
+
+Educational only, not diagnostic and not a substitute for certified ACLS training. Synthetic tracing.
+```
+
+## 16 · WPW pattern · Thu Dec 3 9:00 PM ET (planned; built 2026-11-27, RN-approved 2026-11-27, scheduled)
+
+**Instagram caption**
+```
+The WPW pattern: a shortcut around the AV node. 🫀
+
+An extra pathway between the atria and ventricles skips the AV node's normal delay, so the ventricles start early: short PR, delta wave, wider QRS. If A-fib starts, that pathway can carry dangerously fast beats. In pre-excited A-fib, avoid AV nodal blockers, even adenosine and amiodarone. Cardiovert if unstable, and get expert help.
+
+Rhythm 16 in our heart rhythms series. Practice it on ACLSMED Sim.
+
+Comment SIM and we'll DM you the link.
+
+#ACLS #WPW #NurseEducator #CriticalCareNursing #Paramedic
+
+Educational only, not diagnostic and not a substitute for certified ACLS training. Synthetic tracing.
+```
+
+**YouTube title:** Wolff-Parkinson-White pattern: short PR, delta wave | Heart Rhythms 16 #Shorts
+
+**YouTube description**
+```
+In the Wolff-Parkinson-White pattern an accessory pathway pre-excites the ventricles: short PR, delta wave, wider QRS. In pre-excited A-fib, avoid AV nodal blockers (including adenosine and amiodarone), cardiovert if unstable, and get expert consultation.
+
+Rhythm 16 in the ACLSMED heart rhythms series. Practice it on ACLSMED Sim, on the App Store and Google Play. More at aclsmed.com
+
+#ACLS #WPW #Shorts
 
 Educational only, not diagnostic and not a substitute for certified ACLS training. Synthetic tracing.
 ```

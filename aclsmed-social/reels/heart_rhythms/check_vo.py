@@ -65,6 +65,9 @@ def canon_text(s):
     s = re.sub(r"\bpointe?s?\b", "pointes", s)          # same sound in French
     s = re.sub(r"\btor\s*-?\s*[sz]a(?:h)?(?:d(?:e?[sz]|'s)?|[sz])\b", "torsades", s)
     s = re.sub(r"\bthird\b", "3rd", s)
+    s = re.sub(r"\bwenc?k[aei]?bach\b", "wenckebach", s)  # same sound, Whisper drops the c / writes "wenkabach"
+    s = re.sub(r"\bbigemini\b", "bigeminy", s)            # same sound
+    s = re.sub(r"\bwolf\b", "wolff", s)                # same sound (Wolff-Parkinson-White)
     for k, w in enumerate(["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]):
         s = re.sub(rf"\b{w}\b", str(k), s)
     s = re.sub(r"\bmanoeuvres\b", "maneuvers", s)
